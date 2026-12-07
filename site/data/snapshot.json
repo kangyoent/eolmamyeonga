@@ -1,12 +1,12 @@
 {
  "version": 1,
  "mock": false,
- "generatedAt": "2026-11-30T05:39:13.901Z",
+ "generatedAt": "2026-12-07T05:40:56.088Z",
  "basis": {
   "adults": 2,
   "rooms": 1
  },
- "callsUsed": 125,
+ "callsUsed": 126,
  "cities": {
   "fukuoka": {
    "name": "후쿠오카",
@@ -132,48 +132,48 @@
    "label": "약 한 달 뒤 주말",
    "nights": 3,
    "group": "short",
-   "departureDate": "2027-01-01",
-   "returnDate": "2027-01-04"
+   "departureDate": "2027-01-08",
+   "returnDate": "2027-01-11"
   },
   {
    "id": "w8-fri-3n",
    "label": "약 두 달 뒤 주말",
    "nights": 3,
    "group": "short",
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-01"
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-08"
   },
   {
    "id": "w12-fri-3n",
    "label": "약 석 달 뒤 주말",
    "nights": 3,
    "group": "short",
-   "departureDate": "2027-02-26",
-   "returnDate": "2027-03-01"
+   "departureDate": "2027-03-05",
+   "returnDate": "2027-03-08"
   },
   {
    "id": "w6-tue-3n",
    "label": "평일 출발",
    "nights": 3,
    "group": "short",
-   "departureDate": "2027-01-12",
-   "returnDate": "2027-01-15"
+   "departureDate": "2027-01-19",
+   "returnDate": "2027-01-22"
   },
   {
    "id": "w8-fri-7n",
    "label": "약 두 달 뒤 일주일",
    "nights": 7,
    "group": "long",
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-05"
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-12"
   },
   {
    "id": "w16-fri-7n",
    "label": "약 넉 달 뒤 일주일",
    "nights": 7,
    "group": "long",
-   "departureDate": "2027-03-26",
-   "returnDate": "2027-04-02"
+   "departureDate": "2027-04-02",
+   "returnDate": "2027-04-09"
   }
  ],
  "entries": [
@@ -182,23 +182,23 @@
    "patternId": "w4-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-01",
-   "returnDate": "2027-01-04",
+   "departureDate": "2027-01-08",
+   "returnDate": "2027-01-11",
    "flight": {
-    "amount": 700000,
+    "amount": 846000,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:33:53.000Z",
+    "observedAt": "2026-12-07T05:36:34.000Z",
     "legs": [
      [
       {
-       "number": "7C 1407",
+       "number": "7C 1405",
        "airline": "Jeju Air",
        "from": "ICN",
        "to": "FUK",
-       "departure": "2027-01-01 16:20",
-       "arrival": "2027-01-01 17:55"
+       "departure": "2027-01-08 15:20",
+       "arrival": "2027-01-08 16:50"
       }
      ],
      [
@@ -207,38 +207,39 @@
        "airline": "Jeju Air",
        "from": "FUK",
        "to": "ICN",
-       "departure": "2027-01-04 08:55",
-       "arrival": "2027-01-04 10:30"
+       "departure": "2027-01-11 08:55",
+       "arrival": "2027-01-11 10:30"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpCEgoyMDI3LTAxLTAxIiAKA0lDThIKMjAyNy0wMS0wMRoDRlVLKgI3QzIEMTQwNygAagcIARIDSUNOcgcIARIDRlVLGiASCjIwMjctMDEtMDQoAGoHCAESA0ZVS3IHCAESA0lDTkABQAFIAXABmAEB&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpCEgoyMDI3LTAxLTA4IiAKA0lDThIKMjAyNy0wMS0wOBoDRlVLKgI3QzIEMTQwNSgAagcIARIDSUNOcgcIARIDRlVLGiASCjIwMjctMDEtMTEoAGoHCAESA0ZVS3IHCAESA0lDTkABQAFIAXABmAEB&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": null,
     "rating": null,
     "reviews": null,
     "name": "KOKO HOTEL Hakata Shinkansenguchi",
-    "room": "Semi Double Room",
+    "room": "Standard Semi-Double Room",
     "supplier": "Agoda",
-    "amount": 395468,
+    "amount": 372955,
     "feeReserveKRW": 30000,
-    "taxStatus": "unknown",
+    "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjf6YaO_K6YAxWLr2gJHXmlEjQYACICCAEQEBoCd2Y&co=1&gclid=EAIaIQobChMI3-mGjvyumAMVi69oCR15pRI0EAoYAyAFEgK7YPD_BwE&cid=CAASugHkaJgUaUyspANkiS_wObBq7eqdVCuM8YW7b1-v3PwQEycEzsr1UT28JeN4GETK9L7e8L2mMiAECmnh4Dq57f1CuqmnWSDiVQOPmcgROx7SV0KpYccpKvH6KxSp-qI-RcsO-iQHFvv0okNRHeCPRRfYlh236Jm5aSer28_pyBmdvMsW5QYbJxLqWogge7fKevGIhAymlx0CClYB-SLXBTk3Uq6hXK6nimgnBuvLb9R-uiD7RqqeRY5_MDc&sig=AOD64_0Wj3qxmSWjLJZYyvVBpdHIOzwLmA&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjbivfjycCYAxVvb0cBHQZOLWYYACICCAEQFBoCcXU&co=1&gclid=EAIaIQobChMI24r348nAmAMVb29HAR0GTi1mEAoYAyAHEgL-mvD_BwE&cid=CAASugHkaNLtaj2EXVRDfiilEijePUPr93USK8oDq7HyT9PVRCyuedvkWz00iIoz2mIwU-7cu8s9Eaw3YpmNjoeueZM_JN2cBMnaQY88KFMTRK1H5t1Rl51_qZVMv3NdOrujVPKfNu-_KWg-17h-iKEX_0l0daAJsqjW1ybAfQ0aWBS9IIn4IVwiqKQZk9B-tgb6UEa6RygGblKthG9OKOBQY7qe0Zc21fyXg-naTICLwvcIPKu48VrzurEDaXk&sig=AOD64_1dQw4zP7dmCITarJhTbVhWzDpInw&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChoI_ebV7MGG7OKjARoNL2cvMTFnZDIwcTMzXxAB?hl=en&gl=kr",
-    "breakfast": "complimentary_light",
+    "breakfast": "unknown",
     "cancellation": "unknown",
     "zone": "하카타역 동쪽",
     "station": "JR 하카타역 치쿠시 출구",
     "walk": 4,
     "warnings": [
+     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
      "금연 여부 확인 필요",
      "창문 유무 확인 필요",
      "객실 면적 확인 필요",
      "취소 조건 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:33:56.932Z"
+    "observedAt": "2026-12-07T05:36:44.550Z"
    },
    "errors": []
   },
@@ -247,88 +248,23 @@
    "patternId": "w8-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-01",
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-08",
    "flight": {
-    "amount": 768606,
+    "amount": 1123780,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:34:02.000Z",
+    "observedAt": "2026-12-07T05:36:46.000Z",
     "legs": [
      [
       {
-       "number": "7C 1407",
+       "number": "7C 1405",
        "airline": "Jeju Air",
        "from": "ICN",
        "to": "FUK",
-       "departure": "2027-01-29 16:20",
-       "arrival": "2027-01-29 17:55"
-      }
-     ],
-     [
-      {
-       "number": "BX 446",
-       "airline": "Air Busan",
-       "from": "FUK",
-       "to": "ICN",
-       "departure": "2027-02-01 10:00",
-       "arrival": "2027-02-01 11:45"
-      }
-     ]
-    ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpCEgoyMDI3LTAxLTI5IiAKA0lDThIKMjAyNy0wMS0yORoDRlVLKgI3QzIEMTQwNygAagcIARIDSUNOcgcIARIDRlVLGiASCjIwMjctMDItMDEoAGoHCAESA0ZVS3IHCAESA0lDTkABQAFIAXABmAEB&tfu=EgIIAQ"
-   },
-   "hotel": {
-    "stars": null,
-    "rating": null,
-    "reviews": null,
-    "name": "HOTEL MYSTAYS Fukuoka Tenjin Minami",
-    "room": "Standard Double (Non-smoking)",
-    "supplier": "Trip.com",
-    "amount": 449923,
-    "feeReserveKRW": 30000,
-    "taxStatus": "unknown",
-    "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiS8rCQ_K6YAxUri2gJHdp4BTwYACICCAEQIxoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIkvKwkPyumAMVK4toCR3aeAU8EAoYBCACEgIaPfD_BwE&cid=CAASlwHkaOB48iKpIRV3M1nXizpRJ-Tb7F9FNfyGKD0ceCw3vVEWWQdX-CbYUA3Vo7D857gxMr5luMDLQyuG_FDJtDWNRwkn5GsTA7_yQc0opGvOBB5ellzSP8Q4Gzd6gYUqpdzO0Q5lsRa-hbLG0nivJCC-skShFhD2oR9iyZ1pkjVFQZnPxTSJxEdMFoXk_51po1y6D_HhJcSN&category=acrcp_v1_48&sig=AOD64_3Kt-6pfiYtMa93bRB-SWCzrOAX0w&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChkIh8yIm_3fyPGqARoML2cvMWhoeHJ3MnN6EAE?hl=en&gl=kr",
-    "breakfast": "unknown",
-    "cancellation": "free",
-    "zone": "텐진 남쪽",
-    "station": "텐진미나미역",
-    "walk": 5,
-    "warnings": [
-     "전용 욕실은 판매처 확인 필요",
-     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
-     "창문 유무 확인 필요",
-     "객실 면적 확인 필요"
-    ],
-    "observedAt": "2026-11-30T05:34:04.487Z"
-   },
-   "errors": []
-  },
-  {
-   "city": "fukuoka",
-   "patternId": "w12-fri-3n",
-   "nights": 3,
-   "adults": 2,
-   "departureDate": "2027-02-26",
-   "returnDate": "2027-03-01",
-   "flight": {
-    "amount": 918144,
-    "stage": "roundtrip_search",
-    "outboundEcho": "absent",
-    "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:34:09.000Z",
-    "legs": [
-     [
-      {
-       "number": "RS 457",
-       "airline": "Air Seoul",
-       "from": "ICN",
-       "to": "FUK",
-       "departure": "2027-02-26 14:25",
-       "arrival": "2027-02-26 15:55"
+       "departure": "2027-02-05 15:20",
+       "arrival": "2027-02-05 16:50"
       }
      ],
      [
@@ -337,25 +273,25 @@
        "airline": "Jeju Air",
        "from": "FUK",
        "to": "ICN",
-       "departure": "2027-03-01 08:55",
-       "arrival": "2027-03-01 10:30"
+       "departure": "2027-02-08 08:55",
+       "arrival": "2027-02-08 10:30"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTI2Ih8KA0lDThIKMjAyNy0wMi0yNhoDRlVLKgJSUzIDNDU3KABqBwgBEgNJQ05yBwgBEgNGVUsaIBIKMjAyNy0wMy0wMSgAagcIARIDRlVLcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpCEgoyMDI3LTAyLTA1IiAKA0lDThIKMjAyNy0wMi0wNRoDRlVLKgI3QzIEMTQwNSgAagcIARIDSUNOcgcIARIDRlVLGiASCjIwMjctMDItMDgoAGoHCAESA0ZVS3IHCAESA0lDTkABQAFIAXABmAEB&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": null,
     "rating": null,
     "reviews": null,
     "name": "HOTEL MYSTAYS Fukuoka Tenjin Minami",
-    "room": "Standard Double (Non-smoking)",
-    "supplier": "Hotels.com",
-    "amount": 410599,
+    "room": "Renewal - Standard Double, Non-Smoking",
+    "supplier": "Agoda",
+    "amount": 474707,
     "feeReserveKRW": 30000,
     "taxStatus": "unknown",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjH8LWT_K6YAxWCQkECHa08LJcYACICCAEQAxoCd3M&co=1&ase=2&gclid=EAIaIQobChMIx_C1k_yumAMVgkJBAh2tPCyXEAoYASADEgJwP_D_BwE&cid=CAASlwHkaPpuQZzEbE8vDbi9eDKh9OIEg6MGnNbBBYuM8Mh705CTjJRxG2wPeO0iptpUzsQ6v7YIjHfypxtcAcFk5pG1decYyy8Tneor4ZjvXxwinZei2wMwOoFqQRehGS0DgpEVzD1lLkNQrPSsygqGFvqon0EK0A2uRYXwlL5CvmROebRBRV1w4oHDCvtnd1-nsSdC5ukb4F7T&category=acrcp_v1_48&sig=AOD64_3oTKrjdrHljSAPGWvHm16zGVykpw&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiUrufmycCYAxX_Un8AHZ-gLcEYACICCAEQGxoCb2E&co=1&gclid=EAIaIQobChMIlK7n5snAmAMV_1J_AB2foC3BEAoYBCACEgLMCfD_BwE&cid=CAAS0gHkaMqxiLhXEtW4ulfC8jZIzRwDSf6R70iCWwshMcAEtcBSOGCk3yIrbZzi2pbJNHk_7G4IbuJk0VBVH5haxjBNLoJTjAiFjuLfKYusxOqhIvVoZfp2aLfr3gdTIwaMGDdBSJAkR1xvu9e6l0AO2wt-Thf5r7mwWZP2xreJS-z_-eSautevGLYQw1ivZmhvoIobYwX8tJJJ7EcOehQG8zaH9TdzO-4NOQ2tV7HtdKF1gD052kX9mWkEHyaoDe8pYNlsHreoL29x0PjdaSPh33cBKvM&sig=AOD64_3WOaiZq0qJ3KgmDj95Pv28H-ghjA&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChkIh8yIm_3fyPGqARoML2cvMWhoeHJ3MnN6EAE?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
@@ -368,23 +304,23 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:34:10.697Z"
+    "observedAt": "2026-12-07T05:36:50.554Z"
    },
    "errors": []
   },
   {
    "city": "fukuoka",
-   "patternId": "w6-tue-3n",
+   "patternId": "w12-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-12",
-   "returnDate": "2027-01-15",
+   "departureDate": "2027-03-05",
+   "returnDate": "2027-03-08",
    "flight": {
-    "amount": 785200,
+    "amount": 739000,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:34:17.000Z",
+    "observedAt": "2026-12-07T05:36:52.000Z",
     "legs": [
      [
       {
@@ -392,8 +328,8 @@
        "airline": "Jin Air",
        "from": "ICN",
        "to": "FUK",
-       "departure": "2027-01-12 17:25",
-       "arrival": "2027-01-12 18:50"
+       "departure": "2027-03-05 17:25",
+       "arrival": "2027-03-05 18:50"
       }
      ],
      [
@@ -402,36 +338,103 @@
        "airline": "Jin Air",
        "from": "FUK",
        "to": "ICN",
-       "departure": "2027-01-15 09:15",
-       "arrival": "2027-01-15 10:45"
+       "departure": "2027-03-08 09:15",
+       "arrival": "2027-03-08 10:45"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTEyIh8KA0lDThIKMjAyNy0wMS0xMhoDRlVLKgJMSjIDNDYxKABqBwgBEgNJQ05yBwgBEgNGVUsaIBIKMjAyNy0wMS0xNSgAagcIARIDRlVLcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAzLTA1Ih8KA0lDThIKMjAyNy0wMy0wNRoDRlVLKgJMSjIDNDYxKABqBwgBEgNJQ05yBwgBEgNGVUsaIBIKMjAyNy0wMy0wOCgAagcIARIDRlVLcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": null,
     "rating": null,
     "reviews": null,
-    "name": "KOKO HOTEL Hakata Shinkansenguchi",
-    "room": "Twin Non-Smoking",
+    "name": "HOTEL MYSTAYS Fukuoka Tenjin Minami",
+    "room": "Renewal - Standard Double, Non-Smoking",
     "supplier": "Agoda",
-    "amount": 376639,
+    "amount": 366483,
     "feeReserveKRW": 30000,
-    "taxStatus": "included",
+    "taxStatus": "unknown",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiKjtia_K6YAxW5dH8AHYwENs0YACICCAEQGBoCb2E&co=1&gclid=EAIaIQobChMIio7YmvyumAMVuXR_AB2MBDbNEAoYAyAIEgJwXPD_BwE&cid=CAASugHkaChlSRjoCxbdhJYCnuvoc5-xLVRt9PIdPxjf3aH5dLZQMZkvhXod-W2OOVv5hW-mSjR7e0ecxr49qOup8u7PGxmNljhtWg8-GDWGIlpJijxXbZP676Mat4WXJZL07dRkAUC97wBCbW6fb53Ux7LVrz8X4jtSJhbgBq1_pmV5ZNmh8zElhA6PYdB5LImhHbGoldeYOEoJmwPxctPeTAb9Prqt6Eb-NuAgYbLbuZ5Z8HXQC90sGfePvpE&sig=AOD64_1flsazSYORjtH1oHkMUePMAPHCKw&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChoI_ebV7MGG7OKjARoNL2cvMTFnZDIwcTMzXxAB?hl=en&gl=kr",
-    "breakfast": "complimentary_light",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjA5sjqycCYAxVwvQMAHX0OAq8YACICCAEQJxoCb2E&co=1&gclid=EAIaIQobChMIwObI6snAmAMVcL0DAB19DgKvEAoYBCACEgKBR_D_BwE&cid=CAASugHkaP5pQP782Qp1Bh0nTCZp7HhAy8J8pOWo7nlEvjkYgc4QFUkhWGjBDqjashRT_deVkhkhxXxlxeC2bTLHg_pUoehmzBhGvrvAjubdWppNl6CrN9zbLgGlb80CrYIbafMmUYoZMqyfdBNEXGFwak96L6XgAyJKrjeYqk8ZCYxAS-Sl7g_7f96vFpNG8KZkvSUjo04I_NNKkPs-aXX3PewHrmhWEQLwYrv25R7VzcRMNCSgqIMaBO9NgK0&sig=AOD64_3IOlosf0PNMwsnjlpFcOYwLxT_Tw&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChkIh8yIm_3fyPGqARoML2cvMWhoeHJ3MnN6EAE?hl=en&gl=kr",
+    "breakfast": "unknown",
     "cancellation": "free",
-    "zone": "하카타역 동쪽",
-    "station": "JR 하카타역 치쿠시 출구",
-    "walk": 4,
+    "zone": "텐진 남쪽",
+    "station": "텐진미나미역",
+    "walk": 5,
     "warnings": [
+     "전용 욕실은 판매처 확인 필요",
+     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:34:26.016Z"
+    "observedAt": "2026-12-07T05:36:58.516Z"
+   },
+   "errors": []
+  },
+  {
+   "city": "fukuoka",
+   "patternId": "w6-tue-3n",
+   "nights": 3,
+   "adults": 2,
+   "departureDate": "2027-01-19",
+   "returnDate": "2027-01-22",
+   "flight": {
+    "amount": 739000,
+    "stage": "roundtrip_search",
+    "outboundEcho": "absent",
+    "supplier": "Google Flights",
+    "observedAt": "2026-12-07T05:37:00.000Z",
+    "legs": [
+     [
+      {
+       "number": "LJ 461",
+       "airline": "Jin Air",
+       "from": "ICN",
+       "to": "FUK",
+       "departure": "2027-01-19 17:25",
+       "arrival": "2027-01-19 18:50"
+      }
+     ],
+     [
+      {
+       "number": "LJ 422",
+       "airline": "Jin Air",
+       "from": "FUK",
+       "to": "ICN",
+       "departure": "2027-01-22 09:15",
+       "arrival": "2027-01-22 10:45"
+      }
+     ]
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTE5Ih8KA0lDThIKMjAyNy0wMS0xORoDRlVLKgJMSjIDNDYxKABqBwgBEgNJQ05yBwgBEgNGVUsaIBIKMjAyNy0wMS0yMigAagcIARIDRlVLcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   "hotel": {
+    "stars": null,
+    "rating": null,
+    "reviews": null,
+    "name": "HOTEL MYSTAYS Fukuoka Tenjin Minami",
+    "room": "Standard Double Room - Non-Smoking",
+    "supplier": "Booking.com",
+    "amount": 307973,
+    "feeReserveKRW": 30000,
+    "taxStatus": "unknown",
+    "quoteLevel": "room",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwj5lKrsycCYAxXXtmgJHTW1JusYACICCAEQJBoCd2Y&co=1&gclid=EAIaIQobChMI-ZSq7MnAmAMV17ZoCR01tSbrEAoYBCADEgIBZvD_BwE&cid=CAASrwHkaPz1PKWuU0PEm5GcTUi8xiPGE1zOd1U841wovNzUz8fQY2oyiHqrOmIZ5OgOhVHr7NleFDcgUPEAz1GbH9terlfDbOiKgVh1gXWg-ZPT8WzN_fPM-73oIxSjKMWehDo72JflPp5m96tXjQmn_xuavbp4wkzKuGUgqwJqegG6qgPLvkPPfH11jmJlAbDw9u9u2xh27hEEDInOOtO46T-GH5kxTzcD9ufASCFG2iPp&sig=AOD64_3BFSMmbpT6k14BLKwE2Pd0MCdPiQ&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChkIh8yIm_3fyPGqARoML2cvMWhoeHJ3MnN6EAE?hl=en&gl=kr",
+    "breakfast": "unknown",
+    "cancellation": "free",
+    "zone": "텐진 남쪽",
+    "station": "텐진미나미역",
+    "walk": 5,
+    "warnings": [
+     "전용 욕실은 판매처 확인 필요",
+     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
+     "창문 유무 확인 필요",
+     "객실 면적 확인 필요"
+    ],
+    "observedAt": "2026-12-07T05:37:02.312Z"
    },
    "errors": []
   },
@@ -440,80 +443,14 @@
    "patternId": "w4-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-01",
-   "returnDate": "2027-01-04",
+   "departureDate": "2027-01-08",
+   "returnDate": "2027-01-11",
    "flight": {
-    "amount": 714000,
+    "amount": 704200,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:34:27.000Z",
-    "legs": [
-     [
-      {
-       "number": "LJ 383",
-       "airline": "Jin Air",
-       "from": "ICN",
-       "to": "KIX",
-       "departure": "2027-01-01 20:40",
-       "arrival": "2027-01-01 22:25"
-      }
-     ],
-     [
-      {
-       "number": "LJ 384",
-       "airline": "Jin Air",
-       "from": "KIX",
-       "to": "ICN",
-       "departure": "2027-01-04 23:25",
-       "arrival": "2027-01-05 01:40"
-      }
-     ]
-    ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTAxIh8KA0lDThIKMjAyNy0wMS0wMRoDS0lYKgJMSjIDMzgzKABqBwgBEgNJQ05yBwgBEgNLSVgaIBIKMjAyNy0wMS0wNCgAagcIARIDS0lYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   "hotel": {
-    "stars": null,
-    "rating": null,
-    "reviews": null,
-    "name": "KOKO HOTEL Osaka Namba",
-    "room": "Moderate Double Room, Non Smoking",
-    "supplier": "Hotels.com",
-    "amount": 309476,
-    "feeReserveKRW": 30000,
-    "taxStatus": "unknown",
-    "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjL3cic_K6YAxXCoGgJHfi5AmYYACICCAEQAxoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIy93InPyumAMVwqBoCR34uQJmEAoYASADEgJ2VPD_BwE&cid=CAASlwHkaJRuG1wHpE8rZLW79sRnLdiEXiJ8dhLYph3112Ju5sb1KlX4mdAHTETvNBTlM6hj1oczc7deuhAR2tgmFnwMaY3AoMzFJ2y7Ju8y_5T_crtvuF7t5iv17FR1wJrvaAWjBMXvo_dgJJqz6B3XNviw5cJa1Y02Std51G5q4jZwETAg0M_FRQhXO5_cHdYQBpbTFq4e3K29&category=acrcp_v1_48&sig=AOD64_2Dy0FcsX5KGvrk1CtqjDREEDshzg&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChoIx4K-w-7khIuvARoNL2cvMTFwNXhoeHNrMhAB?hl=en&gl=kr",
-    "breakfast": "unknown",
-    "cancellation": "unknown",
-    "zone": "에비스초",
-    "station": "에비스초역",
-    "walk": 2,
-    "warnings": [
-     "전용 욕실은 판매처 확인 필요",
-     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
-     "창문 유무 확인 필요",
-     "객실 면적 확인 필요",
-     "취소 조건 확인 필요"
-    ],
-    "observedAt": "2026-11-30T05:34:30.042Z"
-   },
-   "errors": []
-  },
-  {
-   "city": "osaka",
-   "patternId": "w8-fri-3n",
-   "nights": 3,
-   "adults": 2,
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-01",
-   "flight": {
-    "amount": 675800,
-    "stage": "roundtrip_search",
-    "outboundEcho": "absent",
-    "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:34:33.000Z",
+    "observedAt": "2026-12-07T05:37:07.000Z",
     "legs": [
      [
       {
@@ -521,8 +458,8 @@
        "airline": "Air Seoul",
        "from": "ICN",
        "to": "KIX",
-       "departure": "2027-01-29 15:20",
-       "arrival": "2027-01-29 17:00"
+       "departure": "2027-01-08 15:20",
+       "arrival": "2027-01-08 17:00"
       }
      ],
      [
@@ -531,25 +468,25 @@
        "airline": "Air Seoul",
        "from": "KIX",
        "to": "ICN",
-       "departure": "2027-02-01 10:00",
-       "arrival": "2027-02-01 11:55"
+       "departure": "2027-01-11 10:00",
+       "arrival": "2027-01-11 11:55"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTI5Ih8KA0lDThIKMjAyNy0wMS0yORoDS0lYKgJSUzIDMzgxKABqBwgBEgNJQ05yBwgBEgNLSVgaIBIKMjAyNy0wMi0wMSgAagcIARIDS0lYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTA4Ih8KA0lDThIKMjAyNy0wMS0wOBoDS0lYKgJSUzIDMzgxKABqBwgBEgNJQ05yBwgBEgNLSVgaIBIKMjAyNy0wMS0xMSgAagcIARIDS0lYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": null,
     "rating": null,
     "reviews": null,
     "name": "KOKO HOTEL Osaka Namba",
-    "room": "Moderate Twin Non-Smoking",
-    "supplier": "Agoda",
-    "amount": 238488,
+    "room": "Moderate Double-Non-Smoking",
+    "supplier": "Trip.com",
+    "amount": 243370,
     "feeReserveKRW": 30000,
-    "taxStatus": "included",
+    "taxStatus": "unknown",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiY2d-f_K6YAxWWpAMAHbI_OiwYACICCAEQJRoCb2E&co=1&gclid=EAIaIQobChMImNnfn_yumAMVlqQDAB2yPzosEAoYBiAHEgJoovD_BwE&cid=CAAS0gHkaKjNQo5Wlp9iZW0i5MsiNCupIFufCN9wgg-7HqVw-BmRucqcmGijGF67luDDYZlvsNQODDLXDO6Mts_mIaw1roKhvT7mWz4zOhm6DfF6TYZKyBEKIIGX1_5A8Tcg39Qa09I365Jyqq65qfPN0OycaVfD4ulG_rHwmySDVmCMSGKjGOAh0UnCdAdNanlcRLaUbBmt9psdbUYrVcaJQVraganjbNZjlZA7lsaWcR8aynsYJ9ez5LaW2SHMNfVCFB6D1gtmqV76ZkFCbK8FgNQ9_OU&sig=AOD64_3a5FOTlyssbwAnrVmac8c-9QINMw&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwj_y8rvycCYAxXw8HkEHZsUNbEYACICCAEQDBoCd2Y&co=1&ase=2&gclid=EAIaIQobChMI_8vK78nAmAMV8PB5BB2bFDWxEAoYAiACEgJTtPD_BwE&cid=CAASlwHkaNHxHavN9O5CEagfj78VM13_U3pjG-JGE8aeL8LzxwG8sZxd8EfKq1ZaBviTeRpaTZfBMe8P-hxhrBSXTM3b9w3DNrrNB-JGlo0XW90ZiE3E9fqFTPFEBsBrPnpyARCRJkawd_70jhgBnOEXjP2OliyoXH5iqxSHBFNHUYiyYa8oXURb_5ai2oapbPYS7OS7id2wDUnt&category=acrcp_v1_48&sig=AOD64_1hiHNrdAT4qckfYtiLIuIBfmsbSw&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChoIx4K-w-7khIuvARoNL2cvMTFwNXhoeHNrMhAB?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
@@ -562,7 +499,72 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:34:34.989Z"
+    "observedAt": "2026-12-07T05:37:09.133Z"
+   },
+   "errors": []
+  },
+  {
+   "city": "osaka",
+   "patternId": "w8-fri-3n",
+   "nights": 3,
+   "adults": 2,
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-08",
+   "flight": {
+    "amount": 1036650,
+    "stage": "roundtrip_search",
+    "outboundEcho": "absent",
+    "supplier": "Google Flights",
+    "observedAt": "2026-12-07T05:37:16.000Z",
+    "legs": [
+     [
+      {
+       "number": "BX 327",
+       "airline": "Air Busan",
+       "from": "ICN",
+       "to": "KIX",
+       "departure": "2027-02-05 09:05",
+       "arrival": "2027-02-05 11:00"
+      }
+     ],
+     [
+      {
+       "number": "KE 736",
+       "airline": "Korean Air",
+       "from": "KIX",
+       "to": "ICN",
+       "departure": "2027-02-08 08:50",
+       "arrival": "2027-02-08 10:55"
+      }
+     ]
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTA1Ih8KA0lDThIKMjAyNy0wMi0wNRoDS0lYKgJCWDIDMzI3KABqBwgBEgNJQ05yBwgBEgNLSVgaIBIKMjAyNy0wMi0wOCgAagcIARIDS0lYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   "hotel": {
+    "stars": null,
+    "rating": null,
+    "reviews": null,
+    "name": "KOKO HOTEL Osaka Namba",
+    "room": "Moderate Double-Non-Smoking",
+    "supplier": "Trip.com",
+    "amount": 290244,
+    "feeReserveKRW": 30000,
+    "taxStatus": "unknown",
+    "quoteLevel": "room",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjDw7vzycCYAxVfJmgBHaRKGdAYACICCAEQKRoCb2E&co=1&gclid=EAIaIQobChMIw8O788nAmAMVXyZoAR2kShnQEAoYBSACEgImu_D_BwE&cid=CAASugHkaM7EAht1mPHN1d3_DpnxFpez_68995MpPYU6_yMnoGFVxwy2dQWPGV6aZaYqP-497o_yO9wnIGxKOtJCAFlULdv8EEEm2RwDeWUFoZ6pRQGoePs-14uwXOQ54Rm2a2uKGKEKAff604RozAc5EdG4B3qlT8zcDR_NkT1Kf2TOpLMvY0t2xHbSXpS-3NBGCmGmgKF6AZYKeWkjHG79gK6mGLtUBKuJYOv9y6Z-5y0roc7idecpltOCLoo&sig=AOD64_1-A5g9Dx1ZSeJ82TJxFblfPEHL7g&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChoIx4K-w-7khIuvARoNL2cvMTFwNXhoeHNrMhAB?hl=en&gl=kr",
+    "breakfast": "unknown",
+    "cancellation": "free",
+    "zone": "에비스초",
+    "station": "에비스초역",
+    "walk": 2,
+    "warnings": [
+     "전용 욕실은 판매처 확인 필요",
+     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
+     "창문 유무 확인 필요",
+     "객실 면적 확인 필요"
+    ],
+    "observedAt": "2026-12-07T05:37:17.329Z"
    },
    "errors": []
   },
@@ -571,23 +573,88 @@
    "patternId": "w12-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-02-26",
-   "returnDate": "2027-03-01",
+   "departureDate": "2027-03-05",
+   "returnDate": "2027-03-08",
    "flight": {
-    "amount": 1103794,
+    "amount": 554200,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:34:42.000Z",
+    "observedAt": "2026-12-07T05:37:19.000Z",
     "legs": [
      [
       {
-       "number": "7C 1371",
-       "airline": "Jeju Air",
+       "number": "RS 379",
+       "airline": "Air Seoul",
        "from": "ICN",
        "to": "KIX",
-       "departure": "2027-02-26 15:30",
-       "arrival": "2027-02-26 17:20"
+       "departure": "2027-03-05 18:50",
+       "arrival": "2027-03-05 20:40"
+      }
+     ],
+     [
+      {
+       "number": "RS 302",
+       "airline": "Air Seoul",
+       "from": "KIX",
+       "to": "ICN",
+       "departure": "2027-03-08 10:00",
+       "arrival": "2027-03-08 11:55"
+      }
+     ]
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAzLTA1Ih8KA0lDThIKMjAyNy0wMy0wNRoDS0lYKgJSUzIDMzc5KABqBwgBEgNJQ05yBwgBEgNLSVgaIBIKMjAyNy0wMy0wOCgAagcIARIDS0lYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   "hotel": {
+    "stars": null,
+    "rating": null,
+    "reviews": null,
+    "name": "KOKO HOTEL Osaka Namba",
+    "room": "Moderate Double Room - Non-Smoking ",
+    "supplier": "Booking.com",
+    "amount": 372375,
+    "feeReserveKRW": 30000,
+    "taxStatus": "unknown",
+    "quoteLevel": "room",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiY8qD1ycCYAxUBvQMAHdwNCk4YACICCAEQHBoCb2E&co=1&ase=2&gclid=EAIaIQobChMImPKg9cnAmAMVAb0DAB3cDQpOEAoYAyADEgLghfD_BwE&cid=CAAS0gHkaL9Q9DwMVmCk5To3zcJh97Chp1ARdi0-BiJgzC6P9YX1x66UuZwbRY3YwD1couVYt3P8-ad-8YHXJ6gDl3dm-G6-9qQiPQclxUlc48Zz_WTGNJMyobpsb3FVIGpF1FMTG6XUPdRtwzWd4Ttl82Fi4efLXAtuTbKoNR_xf-uB_HD8ehn4Khum_P-QMrdBFrrqN9VyQOxczodHNGQaVugjn1wV4icgQQ124zomx__PeHsEybGO51XMX4q84i0-J22Ytfkw8Lb7fzc66YE9s8BrAWA&category=acrcp_v1_48&sig=AOD64_3GCBuzZQZI1dm4BsElUaekLPQqwg&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChoIx4K-w-7khIuvARoNL2cvMTFwNXhoeHNrMhAB?hl=en&gl=kr",
+    "breakfast": "unknown",
+    "cancellation": "free",
+    "zone": "에비스초",
+    "station": "에비스초역",
+    "walk": 2,
+    "warnings": [
+     "전용 욕실은 판매처 확인 필요",
+     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
+     "창문 유무 확인 필요",
+     "객실 면적 확인 필요"
+    ],
+    "observedAt": "2026-12-07T05:37:21.011Z"
+   },
+   "errors": []
+  },
+  {
+   "city": "osaka",
+   "patternId": "w6-tue-3n",
+   "nights": 3,
+   "adults": 2,
+   "departureDate": "2027-01-19",
+   "returnDate": "2027-01-22",
+   "flight": {
+    "amount": 643702,
+    "stage": "roundtrip_search",
+    "outboundEcho": "absent",
+    "supplier": "Google Flights",
+    "observedAt": "2026-12-07T05:37:26.000Z",
+    "legs": [
+     [
+      {
+       "number": "LJ 383",
+       "airline": "Jin Air",
+       "from": "ICN",
+       "to": "KIX",
+       "departure": "2027-01-19 20:40",
+       "arrival": "2027-01-19 22:25"
       }
      ],
      [
@@ -596,91 +663,25 @@
        "airline": "Peach Aviation",
        "from": "KIX",
        "to": "ICN",
-       "departure": "2027-03-01 07:40",
-       "arrival": "2027-03-01 09:45"
+       "departure": "2027-01-22 07:40",
+       "arrival": "2027-01-22 09:45"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpCEgoyMDI3LTAyLTI2IiAKA0lDThIKMjAyNy0wMi0yNhoDS0lYKgI3QzIEMTM3MSgAagcIARIDSUNOcgcIARIDS0lYGiASCjIwMjctMDMtMDEoAGoHCAESA0tJWHIHCAESA0lDTkABQAFIAXABmAEB&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTE5Ih8KA0lDThIKMjAyNy0wMS0xORoDS0lYKgJMSjIDMzgzKABqBwgBEgNJQ05yBwgBEgNLSVgaIBIKMjAyNy0wMS0yMigAagcIARIDS0lYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": null,
     "rating": null,
     "reviews": null,
     "name": "KOKO HOTEL Osaka Namba",
-    "room": "Moderate Double Non-Smoking",
-    "supplier": "Agoda",
-    "amount": 338016,
+    "room": "Moderate Twin-Non-Smoking",
+    "supplier": "Trip.com",
+    "amount": 160488,
     "feeReserveKRW": 30000,
-    "taxStatus": "included",
+    "taxStatus": "unknown",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi_rJik_K6YAxXivQMAHWh1HiIYACICCAEQIxoCb2E&co=1&gclid=EAIaIQobChMIv6yYpPyumAMV4r0DAB1odR4iEAoYBiACEgLTKvD_BwE&cid=CAAS0gHkaEX2BRB75jZDQITbJjcPJVmpzoXT8qeQyoA2YeqtRt10GDv3nwmMS-ext0c5fGK9pR6Bq9K_c7CAjOaS-VP27LD1vzmPzQY7MhxFwoN7BYsty-U5Fpo6fIp0jeynR0ap7R-a98g6tLBRJBkXzWvTtqL0u1PCtKP02hSFx1YudimXhhl6TySiUCDv26cy5hN2hElxTxmGlUAy77ZTOxe7hW5Mdt1iZtxkdX8XuSeGqKqLHmYmSyPChNoc2-z45hxCCUpM7JGnHO1ffKNjWgXmou4&sig=AOD64_3Wf3ttmu1HEb0D2V_6vhukiHvL4Q&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChoIx4K-w-7khIuvARoNL2cvMTFwNXhoeHNrMhAB?hl=en&gl=kr",
-    "breakfast": "unknown",
-    "cancellation": "unknown",
-    "zone": "에비스초",
-    "station": "에비스초역",
-    "walk": 2,
-    "warnings": [
-     "전용 욕실은 판매처 확인 필요",
-     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
-     "창문 유무 확인 필요",
-     "객실 면적 확인 필요",
-     "취소 조건 확인 필요"
-    ],
-    "observedAt": "2026-11-30T05:34:45.821Z"
-   },
-   "errors": []
-  },
-  {
-   "city": "osaka",
-   "patternId": "w6-tue-3n",
-   "nights": 3,
-   "adults": 2,
-   "departureDate": "2027-01-12",
-   "returnDate": "2027-01-15",
-   "flight": {
-    "amount": 734000,
-    "stage": "roundtrip_search",
-    "outboundEcho": "absent",
-    "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:34:49.000Z",
-    "legs": [
-     [
-      {
-       "number": "LJ 383",
-       "airline": "Jin Air",
-       "from": "ICN",
-       "to": "KIX",
-       "departure": "2027-01-12 20:40",
-       "arrival": "2027-01-12 22:25"
-      }
-     ],
-     [
-      {
-       "number": "LJ 314",
-       "airline": "Jin Air",
-       "from": "KIX",
-       "to": "ICN",
-       "departure": "2027-01-15 10:50",
-       "arrival": "2027-01-15 13:05"
-      }
-     ]
-    ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTEyIh8KA0lDThIKMjAyNy0wMS0xMhoDS0lYKgJMSjIDMzgzKABqBwgBEgNJQ05yBwgBEgNLSVgaIBIKMjAyNy0wMS0xNSgAagcIARIDS0lYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   "hotel": {
-    "stars": null,
-    "rating": null,
-    "reviews": null,
-    "name": "KOKO HOTEL Osaka Namba",
-    "room": "Deluxe Twin Non Smoking",
-    "supplier": "Agoda",
-    "amount": 227959,
-    "feeReserveKRW": 30000,
-    "taxStatus": "included",
-    "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi1mNKm_K6YAxU0Un8AHb3ELl8YACICCAEQIRoCb2E&co=1&ase=2&gclid=EAIaIQobChMItZjSpvyumAMVNFJ_AB29xC5fEAoYBSAIEgKWqvD_BwE&cid=CAASugHkaKuNSh7l7cdY06WwsKhT_GWF6A57u-Y5rPiHImPfsTQzBXPkBMViyyqZqdRm1Y5rgScrNHOQbsRpHoripHgxGgqDzYA-sG40bPEPysISHdE9jZPtjbfBYiB_5EZL3qf5yGj-9uHgRiVYnLXWNdvjSFRsxTclkDWEOSLOCRo0YwXg6bk0nnFhF2fZQwDExH9sZ2I3wNlOSVpPHnM0RPA1O5yb8znYOYQBXv-vdYvHzXIJsYa2JZPPjss&category=acrcp_v1_48&sig=AOD64_3y5A27j_NdA6rriPogiDpbhV9Cew&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjWjP76ycCYAxUamoMHHVQ7EJYYACICCAEQChoCZWY&co=1&ase=2&gclid=EAIaIQobChMI1oz--snAmAMVGpqDBx1UOxCWEAoYBCACEgKVN_D_BwE&cid=CAASlwHkaLVnNkzt_LH0cw2_PLn5OV3a3tEqzyUADDXBHRTHsZiruysyfSvQnOhYbyZbzwQqWvwPf9NN0hut2EbiBLGo7ZgaEMUI1lz5mw2u-bZqEe6vvxd37LKgFEb6JbaiJ1730-4y87MmL5NeEUNUb4L1bdDrNDOe4xhyKhEidt7aXivbICH8XsJV8grQHmmK3jnWleFxUVsC&category=acrcp_v1_48&sig=AOD64_3PG-Q1ipi6foABBUHb4SbrruAFFA&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChoIx4K-w-7khIuvARoNL2cvMTFwNXhoeHNrMhAB?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
@@ -693,7 +694,7 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:34:51.044Z"
+    "observedAt": "2026-12-07T05:37:33.043Z"
    },
    "errors": []
   },
@@ -702,14 +703,14 @@
    "patternId": "w4-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-01",
-   "returnDate": "2027-01-04",
+   "departureDate": "2027-01-08",
+   "returnDate": "2027-01-11",
    "flight": {
-    "amount": 912306,
+    "amount": 988942,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:34:53.000Z",
+    "observedAt": "2026-12-07T05:37:34.000Z",
     "legs": [
      [
       {
@@ -717,72 +718,8 @@
        "airline": "Tigerair Taiwan",
        "from": "ICN",
        "to": "TPE",
-       "departure": "2027-01-01 00:30",
-       "arrival": "2027-01-01 02:15"
-      }
-     ],
-     [
-      {
-       "number": "IT 602",
-       "airline": "Tigerair Taiwan",
-       "from": "TPE",
-       "to": "ICN",
-       "departure": "2027-01-04 20:00",
-       "arrival": "2027-01-04 23:30"
-      }
-     ]
-    ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTAxIh8KA0lDThIKMjAyNy0wMS0wMRoDVFBFKgJJVDIDNjAzKABqBwgBEgNJQ05yBwgBEgNUUEUaIBIKMjAyNy0wMS0wNCgAagcIARIDVFBFcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   "hotel": {
-    "stars": null,
-    "rating": null,
-    "reviews": null,
-    "name": "Cityinn Hotel Plus",
-    "room": "Twin Room (No Windows)",
-    "supplier": "Booking.com",
-    "amount": 980342,
-    "feeReserveKRW": 0,
-    "taxStatus": "included",
-    "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjk7-ys_K6YAxWopGgJHZ1vNlsYACICCAEQDRoCd2Y&co=1&gclid=EAIaIQobChMI5O_srPyumAMVqKRoCR2dbzZbEAoYBCACEgJ1JPD_BwE&cid=CAASlwHkaFV_NdF_Z9SJovx1_JAyLHJdBeiZnPI2TW1lp8L3-r42ibZa12T_Cblea2DgS_aPTR9CR3iyAqs8Ycz7z7t1zEDMH3fGK5mn2fAjGpQvGHecyc3A0didjZhz6d8VUgf0km-_OZDdGNl8SFqZ3ul1-IDXah-AwziIVKn7P7bPkLcaMW4vyk2ZRcikuiPDe7kBjbtBGG9G&sig=AOD64_1svYW57GasCCCT2izFk-QZn28zWQ&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChgIle_Lm_iX5aucARoLL2cvMXRyYzJuNmMQAQ?hl=en&gl=kr",
-    "breakfast": "excluded",
-    "cancellation": "unknown",
-    "zone": "시먼",
-    "station": "시먼역 3번 출구",
-    "walk": 1,
-    "warnings": [
-     "금연 여부 확인 필요",
-     "객실 면적 확인 필요",
-     "취소 조건 확인 필요"
-    ],
-    "observedAt": "2026-11-30T05:34:59.038Z"
-   },
-   "errors": []
-  },
-  {
-   "city": "taipei",
-   "patternId": "w8-fri-3n",
-   "nights": 3,
-   "adults": 2,
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-01",
-   "flight": {
-    "amount": 815300,
-    "stage": "roundtrip_search",
-    "outboundEcho": "absent",
-    "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:35:06.000Z",
-    "legs": [
-     [
-      {
-       "number": "IT 603",
-       "airline": "Tigerair Taiwan",
-       "from": "ICN",
-       "to": "TPE",
-       "departure": "2027-01-29 00:30",
-       "arrival": "2027-01-29 02:15"
+       "departure": "2027-01-08 00:30",
+       "arrival": "2027-01-08 02:15"
       }
      ],
      [
@@ -791,37 +728,100 @@
        "airline": "Scoot",
        "from": "TPE",
        "to": "ICN",
-       "departure": "2027-02-01 18:10",
-       "arrival": "2027-02-01 21:40"
+       "departure": "2027-01-11 18:10",
+       "arrival": "2027-01-11 21:40"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTI5Ih8KA0lDThIKMjAyNy0wMS0yORoDVFBFKgJJVDIDNjAzKABqBwgBEgNJQ05yBwgBEgNUUEUaIBIKMjAyNy0wMi0wMSgAagcIARIDVFBFcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTA4Ih8KA0lDThIKMjAyNy0wMS0wOBoDVFBFKgJJVDIDNjAzKABqBwgBEgNJQ05yBwgBEgNUUEUaIBIKMjAyNy0wMS0xMSgAagcIARIDVFBFcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": null,
     "rating": null,
     "reviews": null,
     "name": "Cityinn Hotel Plus",
-    "room": "Standard Room, 1 Double Bed, No Windows",
-    "supplier": "Hotels.com",
-    "amount": 452531,
+    "room": "Double Room",
+    "supplier": "Booking.com",
+    "amount": 759865,
     "feeReserveKRW": 0,
     "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjtnpCx_K6YAxXDlIMHHTEWILAYACICCAEQBRoCZWY&co=1&ase=2&gclid=EAIaIQobChMI7Z6QsfyumAMVw5SDBx0xFiCwEAoYASADEgIRXvD_BwE&cid=CAASlwHkaBCYMeQQ41h4gngiJtYpgL_aekWwRz91f-E_KJE8siw957n6ePYYSRzgx2HZ6GA2E54hJeL17YQh3QGLOzZSs5KIeuysE-wav3pX95MjHxsJ2leCLofczoUg6eEVHqb1OCEXlmYssJB5x8l7bfrjU8Q9y57u-OsGAStdLisXbbQ8YOYC6Fmc1wXWraDWOswB6ZPBtjHM&category=acrcp_v1_48&sig=AOD64_0PDN-c5iAgioWVpN65GoF8dk6uEg&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjGzvb-ycCYAxWwklAGHcbzB4cYACICCAEQHBoCZGc&co=1&gclid=EAIaIQobChMIxs72_snAmAMVsJJQBh3G8weHEAoYAyADEgKxHfD_BwE&cid=CAASlwHkaMn057ApYOyszVXieFLz7qCkOdNMVBYUnG4OK37TuIehx6ohDJs5sKFHeQAbdSyq6ZNpDDCMhvCqhA1oaEg81RDIwWzE1Tp98jjtOhBKDtZJWK5UGiHJt6RJdkPWriuyC8bNwjrLP4GRXVv0gSGDVzcRvek5wmbe_q4bmgJwE5gvQ0l5TDUKbC9ASNNsRgV4BcQFt1Fl&sig=AOD64_0nJLjwHGjMyIzNCD9QJUzSpey_7w&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChgIle_Lm_iX5aucARoLL2cvMXRyYzJuNmMQAQ?hl=en&gl=kr",
     "breakfast": "excluded",
-    "cancellation": "unknown",
+    "cancellation": "free",
     "zone": "시먼",
     "station": "시먼역 3번 출구",
     "walk": 1,
     "warnings": [
      "금연 여부 확인 필요",
-     "객실 면적 확인 필요",
-     "취소 조건 확인 필요"
+     "창문 유무 확인 필요",
+     "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:35:12.992Z"
+    "observedAt": "2026-12-07T05:37:41.279Z"
+   },
+   "errors": []
+  },
+  {
+   "city": "taipei",
+   "patternId": "w8-fri-3n",
+   "nights": 3,
+   "adults": 2,
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-08",
+   "flight": {
+    "amount": 1087812,
+    "stage": "roundtrip_search",
+    "outboundEcho": "absent",
+    "supplier": "Google Flights",
+    "observedAt": "2026-12-07T05:37:44.000Z",
+    "legs": [
+     [
+      {
+       "number": "IT 603",
+       "airline": "Tigerair Taiwan",
+       "from": "ICN",
+       "to": "TPE",
+       "departure": "2027-02-05 00:30",
+       "arrival": "2027-02-05 02:15"
+      }
+     ],
+     [
+      {
+       "number": "TR 872",
+       "airline": "Scoot",
+       "from": "TPE",
+       "to": "ICN",
+       "departure": "2027-02-08 18:10",
+       "arrival": "2027-02-08 21:40"
+      }
+     ]
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTA1Ih8KA0lDThIKMjAyNy0wMi0wNRoDVFBFKgJJVDIDNjAzKABqBwgBEgNJQ05yBwgBEgNUUEUaIBIKMjAyNy0wMi0wOCgAagcIARIDVFBFcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   "hotel": {
+    "stars": null,
+    "rating": null,
+    "reviews": null,
+    "name": "Cityinn Hotel Plus",
+    "room": "Standard Double Room (No Windows)",
+    "supplier": "Booking.com",
+    "amount": 631577,
+    "feeReserveKRW": 0,
+    "taxStatus": "included",
+    "quoteLevel": "room",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwidxomBysCYAxXdowMAHVSCDG4YACICCAEQJxoCb2E&co=1&ase=2&gclid=EAIaIQobChMIncaJgcrAmAMV3aMDAB1UggxuEAoYAyADEgItLPD_BwE&cid=CAAS0gHkaD2QoouGH3FDP-Tt5ldcTa2e7e49b4M6ln9rRdSrRfRqsYg5pX05ULWL854av4vNzxTDhV-Xmu5AQcnEUbkmBlGmdTIufSlQg70UHKZfvDZiMWPEIlnrcQwzd8kUO6KDHHrwakqlG5niQdZ3EtAvfUj0GLn2mtFLkBc1_MmUfcPny8vbbXJh8PbrFNyoCXYqXoYgGIggGxCPVBQ6Uo3a2cNqhxkW33ks4ypLuC6zwaLRRzLMMOyEQbA8n-VX8cnwt2fL9tG7bpF8gJPnMSRN6gQ&category=acrcp_v1_48&sig=AOD64_3HOqYNu1HOzBu7RlELpNl757eiuw&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChgIle_Lm_iX5aucARoLL2cvMXRyYzJuNmMQAQ?hl=en&gl=kr",
+    "breakfast": "excluded",
+    "cancellation": "free",
+    "zone": "시먼",
+    "station": "시먼역 3번 출구",
+    "walk": 1,
+    "warnings": [
+     "금연 여부 확인 필요",
+     "객실 면적 확인 필요"
+    ],
+    "observedAt": "2026-12-07T05:37:45.903Z"
    },
    "errors": []
   },
@@ -830,14 +830,14 @@
    "patternId": "w12-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-02-26",
-   "returnDate": "2027-03-01",
+   "departureDate": "2027-03-05",
+   "returnDate": "2027-03-08",
    "flight": {
-    "amount": 761178,
+    "amount": 612780,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:35:19.000Z",
+    "observedAt": "2026-12-07T05:37:52.000Z",
     "legs": [
      [
       {
@@ -845,8 +845,8 @@
        "airline": "Tigerair Taiwan",
        "from": "ICN",
        "to": "TPE",
-       "departure": "2027-02-26 00:30",
-       "arrival": "2027-02-26 02:15"
+       "departure": "2027-03-05 00:30",
+       "arrival": "2027-03-05 02:15"
       }
      ],
      [
@@ -855,25 +855,25 @@
        "airline": "Scoot",
        "from": "TPE",
        "to": "ICN",
-       "departure": "2027-03-01 18:10",
-       "arrival": "2027-03-01 21:40"
+       "departure": "2027-03-08 18:10",
+       "arrival": "2027-03-08 21:40"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTI2Ih8KA0lDThIKMjAyNy0wMi0yNhoDVFBFKgJJVDIDNjAzKABqBwgBEgNJQ05yBwgBEgNUUEUaIBIKMjAyNy0wMy0wMSgAagcIARIDVFBFcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAzLTA1Ih8KA0lDThIKMjAyNy0wMy0wNRoDVFBFKgJJVDIDNjAzKABqBwgBEgNJQ05yBwgBEgNUUEUaIBIKMjAyNy0wMy0wOCgAagcIARIDVFBFcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": null,
     "rating": null,
     "reviews": null,
     "name": "Cityinn Hotel Plus",
-    "room": "Standard Room, 1 Double Bed, No Windows",
-    "supplier": "Expedia.mx",
-    "amount": 590381,
+    "room": "Twin Room, No Windows",
+    "supplier": "Expedia.co.uk",
+    "amount": 739991,
     "feeReserveKRW": 0,
     "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiDzZG2_K6YAxUDJ9QBHQgiL1AYACICCAEQBBoCb2E&co=1&gclid=EAIaIQobChMIg82RtvyumAMVAyfUAR0IIi9QEAoYASAEEgKMRvD_BwE&cid=CAAS0gHkaC954AjSsMCN7hkJPTxG-y4KeTXZQ2iMWt7md1K8C4E7FKsubNuC8vItN7G1_9rhMpx82so2XjF36Zxr1om2QyGR9ob63L0K5E3ZGlQT4NPWS1rDVOvE5TiMHksS_fbgpY3xPlImGBJgxNIVdob-BXm0ElEA0mL0kHV13hH3204S8r9_7W3UOIgMU4pNGP-wNFxVyf0uFM3SzrgXiYHz2A5qTKDNBt_BJUTzqgNVsbVa0oiX0-cj0-JPqPcGadKG4JlKDdyWGQhKIwTQXrOlLcg&sig=AOD64_1oW9nVTi1-aEMjAkZSk76cR4MTXg&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiMuPqEysCYAxUKlIMHHaDuACkYACICCAEQHBoCZWY&co=1&gclid=EAIaIQobChMIjLj6hMrAmAMVCpSDBx2g7gApEAoYASAKEgK-QfD_BwE&cid=CAASlwHkaH3Mz3O00CHrS0f2mqB_q3bT6agak48OWF2zZTaxSUsZOwWOqc6aBOVSHKmVD2-TQup2arYT7dwillzO16UaGQDvGmC7bPUazMdhLZB56Srx41uRikkOoeJz7d71IkdicZcrQWbKyeXW-3uw6KjOu3ZClLE4LyexP897Vgk0Aq7piqVxExcjJfpdTqeND3G8Q3jDGWw-&sig=AOD64_3RVx6O3cFMDxyg63Neb9q3lCUcuQ&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChgIle_Lm_iX5aucARoLL2cvMXRyYzJuNmMQAQ?hl=en&gl=kr",
     "breakfast": "excluded",
     "cancellation": "free",
@@ -884,7 +884,7 @@
      "금연 여부 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:35:23.498Z"
+    "observedAt": "2026-12-07T05:37:53.763Z"
    },
    "errors": []
   },
@@ -893,14 +893,14 @@
    "patternId": "w6-tue-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-12",
-   "returnDate": "2027-01-15",
+   "departureDate": "2027-01-19",
+   "returnDate": "2027-01-22",
    "flight": {
-    "amount": 1128334,
+    "amount": 1157412,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:35:26.000Z",
+    "observedAt": "2026-12-07T05:37:58.000Z",
     "legs": [
      [
       {
@@ -908,8 +908,8 @@
        "airline": "Tigerair Taiwan",
        "from": "ICN",
        "to": "TPE",
-       "departure": "2027-01-12 00:30",
-       "arrival": "2027-01-12 02:15"
+       "departure": "2027-01-19 00:30",
+       "arrival": "2027-01-19 02:15"
       }
      ],
      [
@@ -918,12 +918,12 @@
        "airline": "Tigerair Taiwan",
        "from": "TPE",
        "to": "ICN",
-       "departure": "2027-01-15 20:00",
-       "arrival": "2027-01-15 23:30"
+       "departure": "2027-01-22 20:00",
+       "arrival": "2027-01-22 23:30"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTEyIh8KA0lDThIKMjAyNy0wMS0xMhoDVFBFKgJJVDIDNjAzKABqBwgBEgNJQ05yBwgBEgNUUEUaIBIKMjAyNy0wMS0xNSgAagcIARIDVFBFcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTE5Ih8KA0lDThIKMjAyNy0wMS0xORoDVFBFKgJJVDIDNjAzKABqBwgBEgNJQ05yBwgBEgNUUEUaIBIKMjAyNy0wMS0yMigAagcIARIDVFBFcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": null,
@@ -932,11 +932,11 @@
     "name": "Cityinn Hotel Plus",
     "room": "Standard Room, 1 Double Bed, No Windows",
     "supplier": "Expedia.mx",
-    "amount": 423127,
+    "amount": 440528,
     "feeReserveKRW": 0,
     "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwit05e5_K6YAxUiO60GHXu7NnYYACICCAEQBBoCcHY&co=1&gclid=EAIaIQobChMIrdOXufyumAMVIjutBh17uzZ2EAoYASAEEgKC7vD_BwE&cid=CAASugHkaDoPbI2wGl1IXVakkr6ZquOzI21BuuZvWHR604vrvf2gzpTj55Njo1_90-4ekFNNnBdPCM2P1ucdvPyhczsljosstCp_UsfFzT3wOQxnKypdF0HwZ3anCEXjofMXrr520HizKpsXraZ_NlgQMUK4T6kpWDU2Fa9W2STEfTc3mB6uieBAqNR1qu1ETNLmDtdGbwMfJyOsHf7o1zQkV9UIe6E0pewlsUxyir119Z4m6FAFRBDlEYET2GA&sig=AOD64_3cVf1oXpQhPnStcceOBqoII5j0dQ&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwj_uOKHysCYAxVoJGgBHc_9GzQYACICCAEQBBoCb2E&co=1&ase=2&gclid=EAIaIQobChMI_7jih8rAmAMVaCRoAR3P_Rs0EAoYASAEEgLRxPD_BwE&cid=CAASugHkaAw22IPfvWzBIxZd2-8RDn4RIwnRba7-5iuDcxwpmk-Lve34B8bQ3H3A-lsaoXRMABfNqGA90V5gw1EoSr6tA6cbvNzg_rKzAd4bKTBuW1__tq3x8Xx_eDUseZN3RGWCPBq_EXnuXdgwXrrDYCHTNtJZnbbHDXT69mptHXZRTfpiLlJlXwMNHJZyOHYGY07V9wGbDZUjmfgo-2qKk-YkdYX3uUc1VZK9Hq-pM7m_pLESfIPRdjv0Qxk&category=acrcp_v1_48&sig=AOD64_1tbRfg5klSWg1VFY3JvQi9zmKCmw&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChgIle_Lm_iX5aucARoLL2cvMXRyYzJuNmMQAQ?hl=en&gl=kr",
     "breakfast": "excluded",
     "cancellation": "free",
@@ -947,7 +947,7 @@
      "금연 여부 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:35:29.574Z"
+    "observedAt": "2026-12-07T05:37:59.845Z"
    },
    "errors": []
   },
@@ -956,179 +956,50 @@
    "patternId": "w4-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-01",
-   "returnDate": "2027-01-04",
+   "departureDate": "2027-01-08",
+   "returnDate": "2027-01-11",
    "flight": {
-    "amount": 852800,
+    "amount": 825052,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:35:36.000Z",
+    "observedAt": "2026-12-07T05:38:02.000Z",
     "legs": [
      [
       {
-       "number": "LJ 5217",
-       "airline": "Jin Air",
+       "number": "YP 731",
+       "airline": "Air Premia",
        "from": "ICN",
        "to": "NRT",
-       "departure": "2027-01-01 08:15",
-       "arrival": "2027-01-01 10:45"
+       "departure": "2027-01-08 08:45",
+       "arrival": "2027-01-08 11:20"
       }
      ],
      [
       {
-       "number": "LJ 5216",
-       "airline": "Jin Air",
-       "from": "NRT",
-       "to": "ICN",
-       "departure": "2027-01-04 13:15",
-       "arrival": "2027-01-04 15:55"
-      }
-     ]
-    ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpCEgoyMDI3LTAxLTAxIiAKA0lDThIKMjAyNy0wMS0wMRoDTlJUKgJMSjIENTIxNygAagcIARIDSUNOcgcIARIDTlJUGiASCjIwMjctMDEtMDQoAGoHCAESA05SVHIHCAESA0lDTkABQAFIAXABmAEB&tfu=EgIIAQ"
-   },
-   "hotel": {
-    "stars": 3,
-    "rating": 4.2,
-    "reviews": 651,
-    "name": "Pearl Hotel Shinjuku Akebono-bashi",
-    "room": "Run of House",
-    "supplier": "Agoda",
-    "amount": 279443,
-    "feeReserveKRW": 0,
-    "taxStatus": "included",
-    "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiq0ZC-_K6YAxUZSUECHVOzOukYACICCAEQDxoCd3M&co=1&ase=2&gclid=EAIaIQobChMIqtGQvvyumAMVGUlBAh1TszrpEAoYBCAJEgKTJfD_BwE&cid=CAASrwHkaKxsnCVqwfC4MM6vk26m0spZzPRT1aXHd82zt3AYGS6nJ8WlNXYtAMtjJRQ-hwLfHdc1Q3wcRgJ2PQc_4zMKm673TmtX9GmvIkWKBJB9Nhjh6wJVBfoEfy91kxlUmKwvI692J2A9DPZHfzAsabVfJ25B1gT1-S8Ib2Er-5pL8KroMsD1zWVy1oVKfOxY2u0n5jDcK9pAy9NnmtOCTlKY6y_eu_KiLqqfNiJw6xd7&category=acrcp_v1_48&sig=AOD64_0K-7Q8dl7KLAphtv7YXYHqCCTAZQ&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChoIw9HJ5ZTywvqxARoNL2cvMTFmOWdmY2xtMBAB?hl=en&gl=kr",
-    "breakfast": "unknown",
-    "cancellation": "unknown",
-    "zone": "신주쿠 주변",
-    "station": "도심 기준점에서 직선 1.6km",
-    "walk": null,
-    "warnings": [
-     "전용 욕실은 판매처 확인 필요",
-     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
-     "금연 여부 확인 필요",
-     "침대 구성 확인 필요",
-     "창문 유무 확인 필요",
-     "객실 면적 확인 필요"
-    ],
-    "observedAt": "2026-11-30T05:35:40.382Z"
-   },
-   "errors": [],
-   "hotelSearch": {
-    "found": 8,
-    "passed": 4,
-    "candidates": [
-     {
-      "name": "KOKO HOTEL Korakuen",
-      "cls": 3,
-      "rating": 3.9,
-      "reviews": 988,
-      "ok": false
-     },
-     {
-      "name": "Pearl Hotel Shinjuku Akebono-bashi",
-      "cls": 3,
-      "rating": 4.2,
-      "reviews": 651,
-      "ok": true
-     },
-     {
-      "name": "Hotel Listel Shinjuku",
-      "cls": 3,
-      "rating": 3.5,
-      "reviews": 1063,
-      "ok": false
-     },
-     {
-      "name": "Hotel Sunlite Shinjuku",
-      "cls": 3,
-      "rating": 3.7,
-      "reviews": 1376,
-      "ok": false
-     },
-     {
-      "name": "APA Hotel Higashi Shinjuku Kabukicho",
-      "cls": 3,
-      "rating": 3.8,
-      "reviews": 1465,
-      "ok": false
-     },
-     {
-      "name": "Richmond Hotel Tokyo Mejiro",
-      "cls": 3,
-      "rating": 4,
-      "reviews": 892,
-      "ok": true
-     },
-     {
-      "name": "APA Hotel Nishi Shinjuku Gochome Eki Tower",
-      "cls": 3,
-      "rating": 4.1,
-      "reviews": 3494,
-      "ok": true
-     },
-     {
-      "name": "APA Hotel Higashi-Shinjuku Kabukicho Tower",
-      "cls": 3,
-      "rating": 4.1,
-      "reviews": 1871,
-      "ok": true
-     }
-    ]
-   }
-  },
-  {
-   "city": "tokyo",
-   "patternId": "w8-fri-3n",
-   "nights": 3,
-   "adults": 2,
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-01",
-   "flight": {
-    "amount": 749966,
-    "stage": "roundtrip_search",
-    "outboundEcho": "absent",
-    "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:35:53.000Z",
-    "legs": [
-     [
-      {
-       "number": "ZG 46",
-       "airline": "ZIPAIR Tokyo",
-       "from": "ICN",
-       "to": "NRT",
-       "departure": "2027-01-29 13:05",
-       "arrival": "2027-01-29 15:30"
-      }
-     ],
-     [
-      {
-       "number": "7C 1102",
+       "number": "7C 1126",
        "airline": "Jeju Air",
        "from": "NRT",
        "to": "ICN",
-       "departure": "2027-02-01 11:35",
-       "arrival": "2027-02-01 14:30"
+       "departure": "2027-01-11 11:50",
+       "arrival": "2027-01-11 14:50"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpAEgoyMDI3LTAxLTI5Ih4KA0lDThIKMjAyNy0wMS0yORoDTlJUKgJaRzICNDYoAGoHCAESA0lDTnIHCAESA05SVBogEgoyMDI3LTAyLTAxKABqBwgBEgNOUlRyBwgBEgNJQ05AAUABSAFwAZgBAQ&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTA4Ih8KA0lDThIKMjAyNy0wMS0wOBoDTlJUKgJZUDIDNzMxKABqBwgBEgNJQ05yBwgBEgNOUlQaIBIKMjAyNy0wMS0xMSgAagcIARIDTlJUcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 3,
     "rating": 4.1,
-    "reviews": 3494,
+    "reviews": 3507,
     "name": "APA Hotel Nishi Shinjuku Gochome Eki Tower",
-    "room": "Semi-double Room, Non Smoking",
-    "supplier": "Expedia.mx",
-    "amount": 385996,
+    "room": "Semi Double Room,Non Smoking, High Floor",
+    "supplier": "Hotels.com",
+    "amount": 594488,
     "feeReserveKRW": 0,
     "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwju-4XG_K6YAxWKN9QBHU19KboYACICCAEQAxoCb2E&co=1&ase=2&gclid=EAIaIQobChMI7vuFxvyumAMVijfUAR1NfSm6EAoYASADEgJ_tfD_BwE&cid=CAASugHkaAR9LgHs9M_TJMuUinNbcFHP_qR0hEoBr7b8y00vZJAdFUhKMdLYt3HKo2rGYJEFP8nxGF7V7Ifpn6B5laB0kwk9bGt4GhKPhyoVY1b7iZmKPIfZO_6wFFM-t4eXyf3R4GjiYtDTxN8UbjP8QMbaQnWFj0g2w7tLsRb97r4UmFfhHm9GRmi1oOrWEO_h-h09wF0kg6jju3AyAu1w5p6XQvIcVOmCe8jh0NSPKDwbrKDb7E007En86y0&category=acrcp_v1_48&sig=AOD64_1t6FIYyYStxw6_Mu83cwYCuk5Z9w&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjL2cONysCYAxVaPgYAHcX0DSQYACICCAEQCRoCd3M&co=1&ase=2&gclid=EAIaIQobChMIy9nDjcrAmAMVWj4GAB3F9A0kEAoYASAJEgL3j_D_BwE&cid=CAASrwHkaCzSyilode2J-XMTh6nuE6a4pSluIEfq8cgNq901HFPMw1oMZTtV4VIpZZjRa5cK1_WBtG0lXVz3CQNAlSXLUUkP0I_C3R__XpNR0e4yYDiNlZm0mvS0vpxTar-hIsroofwQ9OaIrtkI870XJQc0_Y75H14G4zX1iTzhVhIDo6-3ol-RZlfYhQoll9OFzxymaS5co9odFDCFz_OZNi_WHOjaMt8sEGj5uskP7RvS&category=acrcp_v1_48&sig=AOD64_2oS9Tjp5mS0fY-E7BtxlBiVExOcQ&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChkIvKvJp4OBypk9Gg0vZy8xMWZ5bGoxc3RsEAE?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
@@ -1141,39 +1012,46 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:35:56.916Z"
+    "observedAt": "2026-12-07T05:38:11.860Z"
    },
    "errors": [],
    "hotelSearch": {
     "found": 8,
-    "passed": 5,
+    "passed": 3,
     "candidates": [
+     {
+      "name": "Port House Hatsudai",
+      "cls": 3,
+      "rating": 4.8,
+      "reviews": 568,
+      "ok": true
+     },
+     {
+      "name": "Hotel Sunlite Shinjuku",
+      "cls": 3,
+      "rating": 3.7,
+      "reviews": 1383,
+      "ok": false
+     },
+     {
+      "name": "D旅館歌舞伎町 レジデンシャルステージ東新宿204",
+      "cls": 0,
+      "rating": 5,
+      "reviews": 2,
+      "ok": false
+     },
+     {
+      "name": "Best hotel",
+      "cls": 2,
+      "rating": 4.4,
+      "reviews": 120,
+      "ok": false
+     },
      {
       "name": "APA Hotel Nishi Shinjuku Gochome Eki Tower",
       "cls": 3,
       "rating": 4.1,
-      "reviews": 3494,
-      "ok": true
-     },
-     {
-      "name": "APA Hotel Higashi-Shinjuku Kabukicho East",
-      "cls": 3,
-      "rating": 4,
-      "reviews": 973,
-      "ok": true
-     },
-     {
-      "name": "E Hotel Higashi Shinjuku",
-      "cls": 3,
-      "rating": 3.6,
-      "reviews": 547,
-      "ok": false
-     },
-     {
-      "name": "Pearl Hotel Shinjuku Akebono-bashi",
-      "cls": 3,
-      "rating": 4.2,
-      "reviews": 651,
+      "reviews": 3507,
       "ok": true
      },
      {
@@ -1184,24 +1062,17 @@
       "ok": false
      },
      {
-      "name": "Shinjuku Granbell Hotel",
-      "cls": 4,
-      "rating": 4,
-      "reviews": 3571,
-      "ok": true
-     },
-     {
-      "name": "APA HOTEL SHINJUKU-KABUKICHO TOWER",
+      "name": "APA Hotel Shinjuku Gyoemmae",
       "cls": 3,
-      "rating": 3.8,
-      "reviews": 4898,
+      "rating": 3.9,
+      "reviews": 3301,
       "ok": false
      },
      {
       "name": "Sotetsu Fresa Inn Higashi Shinjuku",
       "cls": 3,
       "rating": 4.1,
-      "reviews": 2072,
+      "reviews": 2086,
       "ok": true
      }
     ]
@@ -1209,53 +1080,53 @@
   },
   {
    "city": "tokyo",
-   "patternId": "w12-fri-3n",
+   "patternId": "w8-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-02-26",
-   "returnDate": "2027-03-01",
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-08",
    "flight": {
-    "amount": 967606,
+    "amount": 889054,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:35:59.000Z",
+    "observedAt": "2026-12-07T05:38:14.000Z",
     "legs": [
      [
       {
-       "number": "MM 642",
-       "airline": "Peach Aviation",
+       "number": "ZG 44",
+       "airline": "ZIPAIR Tokyo",
        "from": "ICN",
        "to": "NRT",
-       "departure": "2027-02-26 12:40",
-       "arrival": "2027-02-26 15:15"
+       "departure": "2027-02-05 17:15",
+       "arrival": "2027-02-05 19:40"
       }
      ],
      [
       {
-       "number": "ZG 45",
+       "number": "ZG 43",
        "airline": "ZIPAIR Tokyo",
        "from": "NRT",
        "to": "ICN",
-       "departure": "2027-03-01 08:55",
-       "arrival": "2027-03-01 11:35"
+       "departure": "2027-02-08 10:55",
+       "arrival": "2027-02-08 13:35"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTI2Ih8KA0lDThIKMjAyNy0wMi0yNhoDTlJUKgJNTTIDNjQyKABqBwgBEgNJQ05yBwgBEgNOUlQaIBIKMjAyNy0wMy0wMSgAagcIARIDTlJUcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpAEgoyMDI3LTAyLTA1Ih4KA0lDThIKMjAyNy0wMi0wNRoDTlJUKgJaRzICNDQoAGoHCAESA0lDTnIHCAESA05SVBogEgoyMDI3LTAyLTA4KABqBwgBEgNOUlRyBwgBEgNJQ05AAUABSAFwAZgBAQ&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 3,
     "rating": 4.1,
-    "reviews": 3494,
+    "reviews": 3507,
     "name": "APA Hotel Nishi Shinjuku Gochome Eki Tower",
-    "room": "Semi-double Room, Non Smoking",
-    "supplier": "Expedia.co.uk",
-    "amount": 477671,
+    "room": "Double Room, 1 Bedroom, Non Smoking",
+    "supplier": "Hotels.com",
+    "amount": 510617,
     "feeReserveKRW": 0,
     "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi6qZfK_K6YAxUVi2gJHftXGXEYACICCAEQGBoCd2Y&co=1&gclid=EAIaIQobChMIuqmXyvyumAMVFYtoCR37VxlxEAoYASADEgL20vD_BwE&cid=CAASlwHkaCV7Ete78LKrAeGQsiOzCCrStTEliyeeDZsNr6WauqUSEgsikkxXRFIT3tuT_IkU1UaNSwb_MsS0m_rxxe88pwiROvSMHL8qI6i2cmJ5Pv9r58K0_w9TVfAy-5rsKpAvLUipR5OmLNbh4iwwppI9G1auBYXPpJGxiTcW8sdrKSw3nUv2JCgHbV6_2BLtFfs9ZyWl5mcD&sig=AOD64_20H_MTd3RSquUGRAi51BoKIbAICg&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwin7vKPysCYAxVyGgYAHbCGOUwYACICCAEQBRoCd3M&co=1&gclid=EAIaIQobChMIp-7yj8rAmAMVchoGAB2whjlMEAoYASAFEgKzFvD_BwE&cid=CAASrwHkaKI-s-Zwrsf9Xny-qihSukC7YyFVCim-i80flJTxd72w-FC6g9Y-qhgA6X0C2UbS9cnnGdU9kUua1-pPEMhM90wHRBZa10fUE3yyU0OSs66zkuo1g9IBdr5JrizEEABxS7x-MfWUeM8u41qq46RvXrTCwb9J4PQTO5h5a4-j7caDe9bKFx38XJhUsfFhDlx05ZCYN1anbKrjJerbos6DfiPHwK-p3SWyZCLrrEiz&sig=AOD64_1oZ1RN3jR8Oo48vhiixXCnzq8H_Q&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChkIvKvJp4OBypk9Gg0vZy8xMWZ5bGoxc3RsEAE?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
@@ -1268,26 +1139,33 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:36:05.648Z"
+    "observedAt": "2026-12-07T05:38:16.915Z"
    },
    "errors": [],
    "hotelSearch": {
     "found": 8,
-    "passed": 4,
+    "passed": 2,
     "candidates": [
      {
-      "name": "APA Hotel Nishi Shinjuku Gochome Eki Tower",
-      "cls": 3,
-      "rating": 4.1,
-      "reviews": 3494,
-      "ok": true
+      "name": "ELE Cabin Shinjuku Kabukicho",
+      "cls": 0,
+      "rating": 3.5,
+      "reviews": 154,
+      "ok": false
      },
      {
-      "name": "Shinjuku Granbell Hotel",
-      "cls": 4,
-      "rating": 4,
-      "reviews": 3571,
-      "ok": true
+      "name": "Anshin Oyado Tokyo Man Shinjuku",
+      "cls": 1,
+      "rating": 4.2,
+      "reviews": 2237,
+      "ok": false
+     },
+     {
+      "name": "Apartment Hotel Shinjuku",
+      "cls": 1,
+      "rating": 3.9,
+      "reviews": 408,
+      "ok": false
      },
      {
       "name": "E Hotel Higashi Shinjuku",
@@ -1297,24 +1175,17 @@
       "ok": false
      },
      {
-      "name": "APA Hotel Shinjuku Gyoemmae",
-      "cls": 3,
-      "rating": 3.9,
-      "reviews": 3293,
-      "ok": false
-     },
-     {
-      "name": "Via inn Shinjuku",
+      "name": "APA Hotel Nishi Shinjuku Gochome Eki Tower",
       "cls": 3,
       "rating": 4.1,
-      "reviews": 1442,
+      "reviews": 3507,
       "ok": true
      },
      {
-      "name": "Shinjuku Washington Hotel",
-      "cls": 4,
-      "rating": 3.8,
-      "reviews": 10570,
+      "name": "Premier Hotel Cabin Shinjuku",
+      "cls": 3,
+      "rating": 3.9,
+      "reviews": 1651,
       "ok": false
      },
      {
@@ -1325,10 +1196,137 @@
       "ok": false
      },
      {
+      "name": "Sotetsu Fresa Inn Higashi Shinjuku",
+      "cls": 3,
+      "rating": 4.1,
+      "reviews": 2086,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "city": "tokyo",
+   "patternId": "w12-fri-3n",
+   "nights": 3,
+   "adults": 2,
+   "departureDate": "2027-03-05",
+   "returnDate": "2027-03-08",
+   "flight": {
+    "amount": 812770,
+    "stage": "roundtrip_search",
+    "outboundEcho": "absent",
+    "supplier": "Google Flights",
+    "observedAt": "2026-12-07T05:38:19.000Z",
+    "legs": [
+     [
+      {
+       "number": "MM 642",
+       "airline": "Peach Aviation",
+       "from": "ICN",
+       "to": "NRT",
+       "departure": "2027-03-05 12:40",
+       "arrival": "2027-03-05 15:15"
+      }
+     ],
+     [
+      {
+       "number": "MM 641",
+       "airline": "Peach Aviation",
+       "from": "NRT",
+       "to": "ICN",
+       "departure": "2027-03-08 08:30",
+       "arrival": "2027-03-08 11:50"
+      }
+     ]
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAzLTA1Ih8KA0lDThIKMjAyNy0wMy0wNRoDTlJUKgJNTTIDNjQyKABqBwgBEgNJQ05yBwgBEgNOUlQaIBIKMjAyNy0wMy0wOCgAagcIARIDTlJUcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   "hotel": {
+    "stars": 3,
+    "rating": 4.1,
+    "reviews": 2086,
+    "name": "Sotetsu Fresa Inn Higashi Shinjuku",
+    "room": "Double Room, Non Smoking",
+    "supplier": "Expedia.com",
+    "amount": 752272,
+    "feeReserveKRW": 0,
+    "taxStatus": "unknown",
+    "quoteLevel": "room",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi3t-CSysCYAxVKTEcBHfPKKB4YACICCAEQCRoCcXU&co=1&ase=2&gclid=EAIaIQobChMIt7fgksrAmAMVSkxHAR3zyigeEAoYASADEgLTFfD_BwE&cid=CAASugHkaJo-SUubvyKSfB2Aor7JmWaD69H4zMu4gaIMjm7wQ7EI8Bx9mPkMhs6CzG39VdlOohetf1eUg2hwLdB93iDlXbONqyAmvLWp84XUq14dRAi1WabeGwK9IdGdL30T7zbmHsmEl6dIKEq4ad8Euq8BR8zvMsisid9zeP3aJCZzzVLfN1cZVlJiH88vaAy5WBwyX5sTujEglmwTl4nWT3V-Zuo0iVkctTf0NjDL66r5L_vpIMfpa1wg1jM&category=acrcp_v1_48&sig=AOD64_3NWgQbFeh-l3MPQoEPcaysUj2ivA&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChgIt_7QopSEtoPHARoLL2cvMXRjdnR2bjAQAQ?hl=en&gl=kr",
+    "breakfast": "unknown",
+    "cancellation": "free",
+    "zone": "신주쿠 주변",
+    "station": "도심 기준점에서 직선 0.7km",
+    "walk": null,
+    "warnings": [
+     "전용 욕실은 판매처 확인 필요",
+     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
+     "창문 유무 확인 필요",
+     "객실 면적 확인 필요"
+    ],
+    "observedAt": "2026-12-07T05:38:22.437Z"
+   },
+   "errors": [],
+   "hotelSearch": {
+    "found": 8,
+    "passed": 4,
+    "candidates": [
+     {
+      "name": "ELE Cabin Shinjuku Kabukicho",
+      "cls": 0,
+      "rating": 3.5,
+      "reviews": 154,
+      "ok": false
+     },
+     {
+      "name": "Anshin Oyado Tokyo Man Shinjuku",
+      "cls": 1,
+      "rating": 4.2,
+      "reviews": 2237,
+      "ok": false
+     },
+     {
+      "name": "E Hotel Higashi Shinjuku",
+      "cls": 3,
+      "rating": 3.6,
+      "reviews": 547,
+      "ok": false
+     },
+     {
+      "name": "Premier Hotel Cabin Shinjuku",
+      "cls": 3,
+      "rating": 3.9,
+      "reviews": 1651,
+      "ok": false
+     },
+     {
+      "name": "Sotetsu Fresa Inn Higashi Shinjuku",
+      "cls": 3,
+      "rating": 4.1,
+      "reviews": 2086,
+      "ok": true
+     },
+     {
+      "name": "Via inn Shinjuku",
+      "cls": 3,
+      "rating": 4.1,
+      "reviews": 1445,
+      "ok": true
+     },
+     {
       "name": "Hotel Metropolitan Tokyo Ikebukuro",
       "cls": 4,
       "rating": 4.2,
-      "reviews": 9320,
+      "reviews": 9344,
+      "ok": true
+     },
+     {
+      "name": "La'gent Hotel Shinjuku Kabukicho",
+      "cls": 3,
+      "rating": 4.3,
+      "reviews": 580,
       "ok": true
      }
     ]
@@ -1339,50 +1337,50 @@
    "patternId": "w6-tue-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-12",
-   "returnDate": "2027-01-15",
+   "departureDate": "2027-01-19",
+   "returnDate": "2027-01-22",
    "flight": {
-    "amount": 777488,
+    "amount": 828388,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:36:10.000Z",
+    "observedAt": "2026-12-07T05:38:25.000Z",
     "legs": [
      [
       {
-       "number": "ZG 44",
+       "number": "ZG 46",
        "airline": "ZIPAIR Tokyo",
        "from": "ICN",
        "to": "NRT",
-       "departure": "2027-01-12 17:15",
-       "arrival": "2027-01-12 19:40"
+       "departure": "2027-01-19 13:05",
+       "arrival": "2027-01-19 15:30"
       }
      ],
      [
       {
-       "number": "ZG 43",
-       "airline": "ZIPAIR Tokyo",
+       "number": "YP 732",
+       "airline": "Air Premia",
        "from": "NRT",
        "to": "ICN",
-       "departure": "2027-01-15 10:55",
-       "arrival": "2027-01-15 13:35"
+       "departure": "2027-01-22 12:30",
+       "arrival": "2027-01-22 15:20"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpAEgoyMDI3LTAxLTEyIh4KA0lDThIKMjAyNy0wMS0xMhoDTlJUKgJaRzICNDQoAGoHCAESA0lDTnIHCAESA05SVBogEgoyMDI3LTAxLTE1KABqBwgBEgNOUlRyBwgBEgNJQ05AAUABSAFwAZgBAQ&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpAEgoyMDI3LTAxLTE5Ih4KA0lDThIKMjAyNy0wMS0xORoDTlJUKgJaRzICNDYoAGoHCAESA0lDTnIHCAESA05SVBogEgoyMDI3LTAxLTIyKABqBwgBEgNOUlRyBwgBEgNJQ05AAUABSAFwAZgBAQ&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 3,
     "rating": 4.2,
-    "reviews": 651,
+    "reviews": 654,
     "name": "Pearl Hotel Shinjuku Akebono-bashi",
-    "room": "Semi-Double Non-Smoking",
-    "supplier": "Agoda",
-    "amount": 247775,
+    "room": "[Non-Smoking] Economy Double Room",
+    "supplier": "Expedia.mx",
+    "amount": 299411,
     "feeReserveKRW": 0,
     "taxStatus": "unknown",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi0-9PN_K6YAxVUvQMAHZqdDSIYACICCAEQGBoCb2E&co=1&gclid=EAIaIQobChMItPvTzfyumAMVVL0DAB2anQ0iEAoYAyADEgKIEfD_BwE&cid=CAASugHkaOJVZ1yNDQ_2bhc7mjpsN59mc6d5KCS8hd1XvVdbpnuiUE-4W4wXRrQgcl3fopoKBI51093pqNKsi6--5Q0j0qFDJmhlkkdpeMlDMcwdo0jUHNpzgShDLDAtfmWKerrgFIHAYEmf26E7GHsPOVU4ksqbMiqtysHtG-AinNLis396AZ61uA55oYuXxcMnHrla-F6Z7cbf_dtJFDi9Xv6HGZSTHVIXbXj4EXyO4XUzhPt8ukvZk7MI55Y&sig=AOD64_14vaX-0fBsCGcprlVm4JYEy5jaVQ&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjGuMGVysCYAxWntQMAHdmJDhYYACICCAEQBhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIxrjBlcrAmAMVp7UDAB3ZiQ4WEAoYASAGEgKSS_D_BwE&cid=CAAS0gHkaAj82XMuM9WOmQV4jg_B-Dyn1PxO2_ZKcvaCGS7MjxUjjSEPe9wFjJae8n1d4kFtYbDjzxcm2Ul44uS4uGkdF8gQI_2POekV0kgkgWK2MISbWOymKIvgZOYclKwTwikiQcpQ52PqhSt2qU6M-GHWW3FgxbfQrL7G2brsuIA_3KJ5uC5RHUQhpbrg-Xv264gC5NV1TLMk6E6aA6CMI5oKqEwFfUkK9m9MK7Us2GK74qbxWUdsS0N33GiDrl0nNDCiST1F3_HwyIiCg5wMbR6TQN4&category=acrcp_v1_48&sig=AOD64_04WzhIn5vVMYKhQlWShFFKqmaM1Q&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChoIw9HJ5ZTywvqxARoNL2cvMTFmOWdmY2xtMBAB?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
@@ -1395,7 +1393,7 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:36:12.923Z"
+    "observedAt": "2026-12-07T05:38:28.765Z"
    },
    "errors": [],
    "hotelSearch": {
@@ -1403,60 +1401,60 @@
     "passed": 4,
     "candidates": [
      {
-      "name": "Hotel Sunlite Shinjuku",
-      "cls": 3,
-      "rating": 3.7,
-      "reviews": 1376,
-      "ok": false
-     },
-     {
       "name": "Pearl Hotel Shinjuku Akebono-bashi",
       "cls": 3,
       "rating": 4.2,
-      "reviews": 651,
+      "reviews": 654,
       "ok": true
      },
      {
-      "name": "KOKO HOTEL Korakuen",
+      "name": "Hotel Sunlite Shinjuku",
       "cls": 3,
-      "rating": 3.9,
-      "reviews": 988,
+      "rating": 3.7,
+      "reviews": 1383,
       "ok": false
      },
      {
-      "name": "Sakura Cross Hotel Shinjuku East",
-      "cls": 2,
-      "rating": 4.8,
-      "reviews": 1069,
-      "ok": false
-     },
-     {
-      "name": "Sotetsu Grand Fresa Takadanobaba",
+      "name": "Stay SAKURA Tokyo 新宿 百蔵",
       "cls": 3,
-      "rating": 4.5,
-      "reviews": 631,
-      "ok": true
+      "rating": 4.3,
+      "reviews": 94,
+      "ok": false
      },
      {
       "name": "APA Hotel Nishi Shinjuku Gochome Eki Tower",
       "cls": 3,
       "rating": 4.1,
-      "reviews": 3494,
+      "reviews": 3507,
       "ok": true
      },
      {
-      "name": "APA Hotel Higashi-Shinjuku Kabukicho East",
+      "name": "Sotetsu Fresa Inn Higashi Shinjuku",
       "cls": 3,
-      "rating": 4,
-      "reviews": 973,
+      "rating": 4.1,
+      "reviews": 2086,
       "ok": true
      },
      {
-      "name": "APA Hotel Shinjuku Gyoemmae",
-      "cls": 3,
-      "rating": 3.9,
-      "reviews": 3293,
+      "name": "Shinjuku Washington Hotel ANNEX",
+      "cls": 0,
+      "rating": 3.8,
+      "reviews": 346,
       "ok": false
+     },
+     {
+      "name": "APA HOTEL SHINJUKU-KABUKICHO TOWER",
+      "cls": 3,
+      "rating": 3.8,
+      "reviews": 4910,
+      "ok": false
+     },
+     {
+      "name": "La'gent Hotel Shinjuku Kabukicho",
+      "cls": 3,
+      "rating": 4.3,
+      "reviews": 580,
+      "ok": true
      }
     ]
    }
@@ -1466,102 +1464,125 @@
    "patternId": "w4-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-01",
-   "returnDate": "2027-01-04",
+   "departureDate": "2027-01-08",
+   "returnDate": "2027-01-11",
    "flight": {
-    "amount": 1128350,
+    "amount": 1132594,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:36:20.000Z",
+    "observedAt": "2026-12-07T05:38:30.000Z",
     "legs": [
      [
       {
-       "number": "RS 95",
-       "airline": "Air Seoul",
+       "number": "VJ 879",
+       "airline": "Vietjet",
        "from": "ICN",
        "to": "DAD",
-       "departure": "2027-01-01 20:55",
-       "arrival": "2027-01-01 23:40"
+       "departure": "2027-01-08 07:00",
+       "arrival": "2027-01-08 10:05"
       }
      ],
      [
       {
-       "number": "7C 2218",
-       "airline": "Jeju Air",
+       "number": "VJ 874",
+       "airline": "Vietjet",
        "from": "DAD",
        "to": "ICN",
-       "departure": "2027-01-04 01:30",
-       "arrival": "2027-01-04 07:55"
+       "departure": "2027-01-11 16:20",
+       "arrival": "2027-01-11 22:40"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpAEgoyMDI3LTAxLTAxIh4KA0lDThIKMjAyNy0wMS0wMRoDREFEKgJSUzICOTUoAGoHCAESA0lDTnIHCAESA0RBRBogEgoyMDI3LTAxLTA0KABqBwgBEgNEQURyBwgBEgNJQ05AAUABSAFwAZgBAQ&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTA4Ih8KA0lDThIKMjAyNy0wMS0wOBoDREFEKgJWSjIDODc5KABqBwgBEgNJQ05yBwgBEgNEQUQaIBIKMjAyNy0wMS0xMSgAagcIARIDREFEcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
-   "hotel": null,
-   "errors": [
-    "숙박: MERCY EMERALD HOTEL: 인정하는 예약처의 객실 요금이 없어요.",
-    "숙박: Parosand Danang Hotel: 인정하는 예약처의 객실 요금이 없어요.",
-    "숙박: Pavilion Da Nang Hotel: 인정하는 예약처의 객실 요금이 없어요."
-   ],
+   "hotel": {
+    "stars": 4,
+    "rating": 4.6,
+    "reviews": 888,
+    "name": "PHUC LONG LUXURY DANANG",
+    "room": "Deluxe Twin Room",
+    "supplier": "Agoda",
+    "amount": 514902,
+    "feeReserveKRW": 0,
+    "taxStatus": "included",
+    "quoteLevel": "room",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiegfaZysCYAxUDCWgBHWcqCyYYACICCAEQFBoCb2E&co=1&ase=2&gclid=EAIaIQobChMInoH2mcrAmAMVAwloAR1nKgsmEAoYBCAIEgKZCvD_BwE&cid=CAASugHkaCd37gG1hXpewRy23dTJ5sqed21dfnU0-0iW6lLZM6soMKQ7Mr1Vv79CCzu8TbqjhQMqwrSopxYY7hAtYz3wLIF-ewI-aeJFdE52PAPPL6PnSnv5Flq_-NbPlTiswpwO2V7FR0kl-CefZ9TV9LpZ7avj2av76eBjKOnxZEwY8fDefYuFrMbyXSomZWGg23cZ66yHTyKGE1cROEN24kakFUocx55RdNFAveUfMheF5mFTyZaxdH1xs5s&category=acrcp_v1_48&sig=AOD64_1xK368vXnQ9dU4AH_JIdTG-DbWjg&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChkIrPzvqaCt-rtTGg0vZy8xMXd4a2RmdnExEAE?hl=en&gl=kr",
+    "breakfast": "unknown",
+    "cancellation": "unknown",
+    "zone": "미케 해변·도심",
+    "station": "도심 기준점에서 직선 1.3km",
+    "walk": null,
+    "warnings": [
+     "전용 욕실은 판매처 확인 필요",
+     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
+     "금연 여부 확인 필요",
+     "창문 유무 확인 필요",
+     "객실 면적 확인 필요",
+     "취소 조건 확인 필요"
+    ],
+    "observedAt": "2026-12-07T05:38:37.932Z"
+   },
+   "errors": [],
    "hotelSearch": {
     "found": 8,
-    "passed": 5,
+    "passed": 6,
     "candidates": [
      {
-      "name": "Maris Beachside Hotel Da Nang",
+      "name": "Ocean Glow Boutique Da Nang by Haviland",
       "cls": 0,
-      "rating": 5,
-      "reviews": 43,
-      "ok": false
-     },
-     {
-      "name": "Sea Front Hotel",
-      "cls": 4,
-      "rating": 3.7,
-      "reviews": 465,
-      "ok": false
-     },
-     {
-      "name": "LAVISH OCEAN INN Đà Nẵng",
-      "cls": 0,
-      "rating": 4.5,
-      "reviews": 234,
+      "rating": 4.6,
+      "reviews": 572,
       "ok": false
      },
      {
       "name": "MERCY EMERALD HOTEL",
       "cls": 4,
       "rating": 4.7,
-      "reviews": 1605,
+      "reviews": 1606,
       "ok": true
      },
      {
-      "name": "Parosand Danang Hotel",
-      "cls": 4,
-      "rating": 4.8,
-      "reviews": 5435,
-      "ok": true
+      "name": "LAVISH OCEAN INN Đà Nẵng",
+      "cls": 0,
+      "rating": 4.5,
+      "reviews": 240,
+      "ok": false
      },
      {
-      "name": "Pavilion Da Nang Hotel",
+      "name": "PHUC LONG LUXURY DANANG",
       "cls": 4,
-      "rating": 4.4,
-      "reviews": 1970,
-      "ok": true
-     },
-     {
-      "name": "Minh Toan SAFI Ocean Hotel",
-      "cls": 4,
-      "rating": 4.7,
-      "reviews": 3908,
+      "rating": 4.6,
+      "reviews": 888,
       "ok": true
      },
      {
       "name": "Sunny Ocean Hotel & Spa",
       "cls": 4,
       "rating": 4.3,
-      "reviews": 650,
+      "reviews": 651,
+      "ok": true
+     },
+     {
+      "name": "Pavilion Da Nang Hotel",
+      "cls": 4,
+      "rating": 4.4,
+      "reviews": 1976,
+      "ok": true
+     },
+     {
+      "name": "BlueSun Hotel",
+      "cls": 4,
+      "rating": 4.8,
+      "reviews": 2656,
+      "ok": true
+     },
+     {
+      "name": "Diamond Sea Hotel",
+      "cls": 4,
+      "rating": 4.4,
+      "reviews": 2060,
       "ok": true
      }
     ]
@@ -1572,23 +1593,23 @@
    "patternId": "w8-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-01",
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-08",
    "flight": {
-    "amount": 880836,
+    "amount": 1518826,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:36:32.000Z",
+    "observedAt": "2026-12-07T05:38:39.000Z",
     "legs": [
      [
       {
-       "number": "VJ 879",
-       "airline": "Vietjet",
+       "number": "TW 7",
+       "airline": "Trinity Airways",
        "from": "ICN",
        "to": "DAD",
-       "departure": "2027-01-29 07:00",
-       "arrival": "2027-01-29 10:05"
+       "departure": "2027-02-05 07:45",
+       "arrival": "2027-02-05 10:55"
       }
      ],
      [
@@ -1597,30 +1618,30 @@
        "airline": "Air Seoul",
        "from": "DAD",
        "to": "ICN",
-       "departure": "2027-02-01 00:40",
-       "arrival": "2027-02-01 07:15"
+       "departure": "2027-02-08 00:40",
+       "arrival": "2027-02-08 07:15"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTI5Ih8KA0lDThIKMjAyNy0wMS0yORoDREFEKgJWSjIDODc5KABqBwgBEgNJQ05yBwgBEgNEQUQaIBIKMjAyNy0wMi0wMSgAagcIARIDREFEcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAho_EgoyMDI3LTAyLTA1Ih0KA0lDThIKMjAyNy0wMi0wNRoDREFEKgJUVzIBNygAagcIARIDSUNOcgcIARIDREFEGiASCjIwMjctMDItMDgoAGoHCAESA0RBRHIHCAESA0lDTkABQAFIAXABmAEB&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 4,
-    "rating": 4.7,
-    "reviews": 1323,
-    "name": "Sea Near Me Hotel",
-    "room": "Superior Double Room",
-    "supplier": "Expedia.co.uk",
-    "amount": 319786,
+    "rating": 4.6,
+    "reviews": 888,
+    "name": "PHUC LONG LUXURY DANANG",
+    "room": "Deluxe Twin Room",
+    "supplier": "Agoda",
+    "amount": 515544,
     "feeReserveKRW": 0,
     "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjIxszY_K6YAxUQnYMHHQxSFgsYACICCAEQHRoCZWY&co=1&gclid=EAIaIQobChMIyMbM2PyumAMVEJ2DBx0MUhYLEAoYASAEEgJ27vD_BwE&cid=CAASlwHkaNOiq_SAPWuzUyKJj3vk5uw9ogBhGZl3R-1kt0y7DoA5jQ4VbOjDsOJ_RyULXM3kfP0NHCCh26f_GjSdMVYQo_OUKFtT5xrfVoYP9qC5DweouLMRwxl7TfDgXkL7JrsGwfi5Uv0T4nwDTNg45wdZ4OtPf2wX5mwmSffKSK1FjHTSYklCe6snvxUY75ZA8FlxexLANRM_&sig=AOD64_39DIraDtCfLgBN1jW4iqj2N_c39g&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChkIhfP-ja-3lbFjGg0vZy8xMXZxNnpzdmg4EAE?hl=en&gl=kr",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjLh_ycysCYAxVHCWgBHRU2DYwYACICCAEQDhoCb2E&co=1&gclid=EAIaIQobChMIy4f8nMrAmAMVRwloAR0VNg2MEAoYBCAGEgLPPfD_BwE&cid=CAASugHkaKsS08IkdRtz1Idwk5wjNyYJb01u8PAWdzIc8DeDv2lCt2eNkv8TchAa_uyIH6RQyEe1mX3ng8XuBwoNe8whiHNKx9JMbqET0u9Ob6wrMmYzZucnjkv8a5CBTxAooDlhlXykwH-WJ_XDiknDIbWaJssv0aPjrpahPjUpx7UZ4pdMDhCiwX9utOK5bVURdn--fFHJ5UZc9jIUy5CCgdzyIzwzM5lNbrKjkiw0pKnjmdYMPXek998w7FM&sig=AOD64_042LAR6pesYxDdDutqBi4Vg9eiIA&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChkIrPzvqaCt-rtTGg0vZy8xMXd4a2RmdnExEAE?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "unknown",
     "zone": "미케 해변·도심",
-    "station": "도심 기준점에서 직선 0.1km",
+    "station": "도심 기준점에서 직선 1.3km",
     "walk": null,
     "warnings": [
      "전용 욕실은 판매처 확인 필요",
@@ -1630,20 +1651,119 @@
      "객실 면적 확인 필요",
      "취소 조건 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:36:35.773Z"
+    "observedAt": "2026-12-07T05:38:44.170Z"
    },
    "errors": [],
    "hotelSearch": {
     "found": 8,
-    "passed": 5,
+    "passed": 4,
     "candidates": [
      {
-      "name": "Sea Near Me Hotel",
-      "cls": 4,
+      "name": "DC Residence Hotel & Apartments Da Nang",
+      "cls": 0,
       "rating": 4.7,
-      "reviews": 1323,
+      "reviews": 51,
+      "ok": false
+     },
+     {
+      "name": "Cocorico Danang Beach Hotel",
+      "cls": 0,
+      "rating": 4.4,
+      "reviews": 214,
+      "ok": false
+     },
+     {
+      "name": "Ocean Glow Boutique Da Nang by Haviland",
+      "cls": 0,
+      "rating": 4.6,
+      "reviews": 572,
+      "ok": false
+     },
+     {
+      "name": "The Memory - Danang",
+      "cls": 3,
+      "rating": 4.7,
+      "reviews": 643,
       "ok": true
      },
+     {
+      "name": "PHUC LONG LUXURY DANANG",
+      "cls": 4,
+      "rating": 4.6,
+      "reviews": 888,
+      "ok": true
+     },
+     {
+      "name": "JBAY Beachfront Boutique Hotel Da Nang",
+      "cls": 4,
+      "rating": 4.4,
+      "reviews": 487,
+      "ok": true
+     },
+     {
+      "name": "BlueSun Hotel",
+      "cls": 4,
+      "rating": 4.8,
+      "reviews": 2656,
+      "ok": true
+     },
+     {
+      "name": "Mai's Boutique",
+      "cls": 0,
+      "rating": 4.7,
+      "reviews": 223,
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "city": "danang",
+   "patternId": "w12-fri-3n",
+   "nights": 3,
+   "adults": 2,
+   "departureDate": "2027-03-05",
+   "returnDate": "2027-03-08",
+   "flight": {
+    "amount": 704836,
+    "stage": "roundtrip_search",
+    "outboundEcho": "absent",
+    "supplier": "Google Flights",
+    "observedAt": "2026-12-07T05:38:46.000Z",
+    "legs": [
+     [
+      {
+       "number": "VJ 879",
+       "airline": "Vietjet",
+       "from": "ICN",
+       "to": "DAD",
+       "departure": "2027-03-05 07:00",
+       "arrival": "2027-03-05 10:05"
+      }
+     ],
+     [
+      {
+       "number": "VJ 874",
+       "airline": "Vietjet",
+       "from": "DAD",
+       "to": "ICN",
+       "departure": "2027-03-08 16:20",
+       "arrival": "2027-03-08 22:40"
+      }
+     ]
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAzLTA1Ih8KA0lDThIKMjAyNy0wMy0wNRoDREFEKgJWSjIDODc5KABqBwgBEgNJQ05yBwgBEgNEQUQaIBIKMjAyNy0wMy0wOCgAagcIARIDREFEcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   "hotel": null,
+   "errors": [
+    "숙박: PHUC LONG LUXURY DANANG: 인정하는 예약처의 객실 요금이 없어요.",
+    "숙박: Maximilan Hotel: 인정하는 예약처의 객실 요금이 없어요.",
+    "숙박: Minh Toan SAFI Ocean Hotel: 인정하는 예약처의 객실 요금이 없어요."
+   ],
+   "hotelSearch": {
+    "found": 8,
+    "passed": 6,
+    "candidates": [
      {
       "name": "Ocean Glow Boutique Da Nang by Haviland",
       "cls": 0,
@@ -1655,171 +1775,49 @@
       "name": "LAVISH OCEAN INN Đà Nẵng",
       "cls": 0,
       "rating": 4.5,
-      "reviews": 234,
+      "reviews": 240,
       "ok": false
-     },
-     {
-      "name": "MERCY EMERALD HOTEL",
-      "cls": 4,
-      "rating": 4.7,
-      "reviews": 1605,
-      "ok": true
-     },
-     {
-      "name": "CASA ROSA APARTMENT/HOTEL",
-      "cls": 3,
-      "rating": 4.8,
-      "reviews": 144,
-      "ok": true
-     },
-     {
-      "name": "Mai's Boutique",
-      "cls": 0,
-      "rating": 4.7,
-      "reviews": 222,
-      "ok": false
-     },
-     {
-      "name": "Pavilion Da Nang Hotel",
-      "cls": 4,
-      "rating": 4.4,
-      "reviews": 1970,
-      "ok": true
      },
      {
       "name": "PHUC LONG LUXURY DANANG",
       "cls": 4,
       "rating": 4.6,
-      "reviews": 876,
-      "ok": true
-     }
-    ]
-   }
-  },
-  {
-   "city": "danang",
-   "patternId": "w12-fri-3n",
-   "nights": 3,
-   "adults": 2,
-   "departureDate": "2027-02-26",
-   "returnDate": "2027-03-01",
-   "flight": {
-    "amount": 1262850,
-    "stage": "roundtrip_search",
-    "outboundEcho": "absent",
-    "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:36:37.000Z",
-    "legs": [
-     [
-      {
-       "number": "VJ 879",
-       "airline": "Vietjet",
-       "from": "ICN",
-       "to": "DAD",
-       "departure": "2027-02-26 07:00",
-       "arrival": "2027-02-26 10:05"
-      }
-     ],
-     [
-      {
-       "number": "VJ 878",
-       "airline": "Vietjet",
-       "from": "DAD",
-       "to": "ICN",
-       "departure": "2027-03-01 23:40",
-       "arrival": "2027-03-02 06:00"
-      }
-     ]
-    ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTI2Ih8KA0lDThIKMjAyNy0wMi0yNhoDREFEKgJWSjIDODc5KABqBwgBEgNJQ05yBwgBEgNEQUQaIBIKMjAyNy0wMy0wMSgAagcIARIDREFEcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   "hotel": {
-    "stars": 4,
-    "rating": 4.5,
-    "reviews": 538,
-    "name": "Ruby Star Da Nang - Central My Khe Beach",
-    "room": "Junior Room City View",
-    "supplier": "Hotels.com",
-    "amount": 247546,
-    "feeReserveKRW": 0,
-    "taxStatus": "included",
-    "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwici-jc_K6YAxWu83kEHdZ-KAQYACICCAEQAxoCd2Y&co=1&gclid=EAIaIQobChMInIvo3PyumAMVrvN5BB3WfigEEAoYASADEgIspfD_BwE&cid=CAASlwHkaATiicPY3Hq7H75gMwwgMtzSlCc9q1CJrb5T-Tby8WDNNgBmZzFiuNoK9rh0DqRxv5cBqTkyN2AIAO8Osu6aDDNC3pGJLDZS0H10NRFkMQCFwFdmNeNrqc8ElX3sapE2Uby3PvCDf_D_DuROTxRaRbK7avCLHDhwRMWa27L_PjzA1-6q9iEOQnoLMljSBLktow36LdiN&sig=AOD64_3mTyX-Yyw9P0LztyipFDgiRenvKA&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChkIu-i5vd21ocE0Gg0vZy8xMXRuenJqbThkEAE?hl=en&gl=kr",
-    "breakfast": "unknown",
-    "cancellation": "free",
-    "zone": "미케 해변·도심",
-    "station": "도심 기준점에서 직선 0.2km",
-    "walk": null,
-    "warnings": [
-     "전용 욕실은 판매처 확인 필요",
-     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
-     "금연 여부 확인 필요",
-     "침대 구성 확인 필요",
-     "창문 유무 확인 필요",
-     "객실 면적 확인 필요"
-    ],
-    "observedAt": "2026-11-30T05:36:44.418Z"
-   },
-   "errors": [],
-   "hotelSearch": {
-    "found": 8,
-    "passed": 7,
-    "candidates": [
-     {
-      "name": "LAVISH OCEAN INN Đà Nẵng",
-      "cls": 0,
-      "rating": 4.5,
-      "reviews": 234,
-      "ok": false
-     },
-     {
-      "name": "MERCY EMERALD HOTEL",
-      "cls": 4,
-      "rating": 4.7,
-      "reviews": 1605,
-      "ok": true
-     },
-     {
-      "name": "Ruby Star Da Nang - Central My Khe Beach",
-      "cls": 4,
-      "rating": 4.5,
-      "reviews": 538,
-      "ok": true
-     },
-     {
-      "name": "Pavilion Da Nang Hotel",
-      "cls": 4,
-      "rating": 4.4,
-      "reviews": 1970,
-      "ok": true
-     },
-     {
-      "name": "PHUC LONG LUXURY DANANG",
-      "cls": 4,
-      "rating": 4.6,
-      "reviews": 876,
-      "ok": true
-     },
-     {
-      "name": "Parosand Danang Hotel",
-      "cls": 4,
-      "rating": 4.8,
-      "reviews": 5435,
+      "reviews": 888,
       "ok": true
      },
      {
       "name": "Maximilan Hotel",
       "cls": 4,
       "rating": 4.5,
-      "reviews": 1632,
+      "reviews": 1636,
       "ok": true
      },
      {
       "name": "Minh Toan SAFI Ocean Hotel",
       "cls": 4,
       "rating": 4.7,
-      "reviews": 3908,
+      "reviews": 3905,
+      "ok": true
+     },
+     {
+      "name": "JBAY Beachfront Boutique Hotel Da Nang",
+      "cls": 4,
+      "rating": 4.4,
+      "reviews": 487,
+      "ok": true
+     },
+     {
+      "name": "Parosand Danang Hotel",
+      "cls": 4,
+      "rating": 4.8,
+      "reviews": 5458,
+      "ok": true
+     },
+     {
+      "name": "Mandila Beach Hotel",
+      "cls": 4,
+      "rating": 4.6,
+      "reviews": 3035,
       "ok": true
      }
     ]
@@ -1830,14 +1828,14 @@
    "patternId": "w6-tue-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-12",
-   "returnDate": "2027-01-15",
+   "departureDate": "2027-01-19",
+   "returnDate": "2027-01-22",
    "flight": {
-    "amount": 958116,
+    "amount": 919232,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:36:46.000Z",
+    "observedAt": "2026-12-07T05:38:56.000Z",
     "legs": [
      [
       {
@@ -1845,35 +1843,35 @@
        "airline": "Vietjet",
        "from": "ICN",
        "to": "DAD",
-       "departure": "2027-01-12 07:00",
-       "arrival": "2027-01-12 10:05"
+       "departure": "2027-01-19 07:00",
+       "arrival": "2027-01-19 10:05"
       }
      ],
      [
       {
-       "number": "VJ 878",
+       "number": "VJ 874",
        "airline": "Vietjet",
        "from": "DAD",
        "to": "ICN",
-       "departure": "2027-01-15 23:40",
-       "arrival": "2027-01-16 06:00"
+       "departure": "2027-01-22 16:20",
+       "arrival": "2027-01-22 22:40"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTEyIh8KA0lDThIKMjAyNy0wMS0xMhoDREFEKgJWSjIDODc5KABqBwgBEgNJQ05yBwgBEgNEQUQaIBIKMjAyNy0wMS0xNSgAagcIARIDREFEcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTE5Ih8KA0lDThIKMjAyNy0wMS0xORoDREFEKgJWSjIDODc5KABqBwgBEgNJQ05yBwgBEgNEQUQaIBIKMjAyNy0wMS0yMigAagcIARIDREFEcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 4,
     "rating": 4.3,
-    "reviews": 322,
+    "reviews": 324,
     "name": "Elites Hotel",
-    "room": "Deluxe Double Room",
-    "supplier": "Booking.com",
-    "amount": 67992,
+    "room": "Deluxe Double Room, City View",
+    "supplier": "Expedia.mx",
+    "amount": 242120,
     "feeReserveKRW": 0,
     "taxStatus": "unknown",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwikt4Lg_K6YAxVaR0ECHc7EEoQYACICCAEQAhoCd3M&co=1&ase=2&gclid=EAIaIQobChMIpLeC4PyumAMVWkdBAh3OxBKEEAoYAiACEgJncPD_BwE&cid=CAASlwHkaM5S3-gYHFfpLIQeQcnL8XOj_I-2SuBmBWhkB6HPiHTdLThaFXTnbqJjqBDOiSbvR77vU4lxijDRzOwBTJHSXY4TzqAEBl9xAWGl3FTxQ_y_46HLQ16MTa71EZ2F3ItYlVCU7vHomdHU_lKTZGt4SV0mO6c0FdhC2UzDRVCqJ0r8_f9yxCtq86B47fqkUitAKdNYhtIm&category=acrcp_v1_48&sig=AOD64_00LKHA_M-dRkRiuoDwMWXEAVYxxA&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjKnbanysCYAxWzMdQBHTyLMawYACICCAEQAhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIyp22p8rAmAMVszHUAR08izGsEAoYASACEgJjrPD_BwE&cid=CAASugHkaEmcevClXwlvTyVWwTCbkWZpDZCzr7r30ZzfxEJ9wBEwBw3-jx_3pnrWpSJIpD523Ma0GhPaoESpvAqRIMmH0fcNIDMydq1i6mvFboy1yoiX8kA_d7Yt-GingsZqqdIs95UrCpTRhPjdJkLJW9tyTwxdsVIDd-KN-uVH-fnQftYJZnwm6Bht1sNpHZTnHiP7p6hv-N_2EcrU5QRzvpZuLPXigJyw_LzYhEdT6L94FH6F3Rm1zrmSZ00&category=acrcp_v1_48&sig=AOD64_0uOkmzUiRdZ7hMw5mZeDnNE7kz8g&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChkIgu6dwrT21fwXGg0vZy8xMWxkeDRraDM5EAE?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
@@ -1887,7 +1885,7 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:36:51.372Z"
+    "observedAt": "2026-12-07T05:39:06.388Z"
    },
    "errors": [],
    "hotelSearch": {
@@ -1895,25 +1893,11 @@
     "passed": 5,
     "candidates": [
      {
-      "name": "Elites Hotel",
-      "cls": 4,
-      "rating": 4.3,
-      "reviews": 322,
-      "ok": true
-     },
-     {
-      "name": "Le House Boutique Hotel",
-      "cls": 3,
-      "rating": 3.7,
-      "reviews": 515,
-      "ok": false
-     },
-     {
-      "name": "Sea Near Me Hotel",
-      "cls": 4,
+      "name": "DC Residence Hotel & Apartments Da Nang",
+      "cls": 0,
       "rating": 4.7,
-      "reviews": 1323,
-      "ok": true
+      "reviews": 51,
+      "ok": false
      },
      {
       "name": "Ocean Glow Boutique Da Nang by Haviland",
@@ -1923,31 +1907,45 @@
       "ok": false
      },
      {
-      "name": "MERCY EMERALD HOTEL",
+      "name": "Elites Hotel",
       "cls": 4,
-      "rating": 4.7,
-      "reviews": 1605,
+      "rating": 4.3,
+      "reviews": 324,
       "ok": true
      },
      {
       "name": "LAVISH OCEAN INN Đà Nẵng",
       "cls": 0,
       "rating": 4.5,
-      "reviews": 234,
+      "reviews": 240,
       "ok": false
      },
      {
-      "name": "PHUC LONG LUXURY DANANG",
-      "cls": 4,
-      "rating": 4.6,
-      "reviews": 876,
+      "name": "The Memory - Danang",
+      "cls": 3,
+      "rating": 4.7,
+      "reviews": 643,
       "ok": true
      },
      {
       "name": "Pavilion Da Nang Hotel",
       "cls": 4,
       "rating": 4.4,
-      "reviews": 1970,
+      "reviews": 1976,
+      "ok": true
+     },
+     {
+      "name": "PHUC LONG LUXURY DANANG",
+      "cls": 4,
+      "rating": 4.6,
+      "reviews": 888,
+      "ok": true
+     },
+     {
+      "name": "Maximilan Hotel",
+      "cls": 4,
+      "rating": 4.5,
+      "reviews": 1636,
       "ok": true
      }
     ]
@@ -1958,81 +1956,90 @@
    "patternId": "w4-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-01",
-   "returnDate": "2027-01-04",
+   "departureDate": "2027-01-08",
+   "returnDate": "2027-01-11",
    "flight": {
-    "amount": 1134924,
+    "amount": 1115310,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:36:58.000Z",
+    "observedAt": "2026-12-07T05:39:09.000Z",
     "legs": [
      [
       {
-       "number": "VJ 837",
-       "airline": "Vietjet",
+       "number": "BX 103",
+       "airline": "Air Busan",
        "from": "ICN",
        "to": "CXR",
-       "departure": "2027-01-01 07:00",
-       "arrival": "2027-01-01 10:10"
+       "departure": "2027-01-08 16:50",
+       "arrival": "2027-01-08 20:20"
       }
      ],
      [
       {
-       "number": "VJ 836",
-       "airline": "Vietjet",
+       "number": "VN 440",
+       "airline": "Vietnam Airlines",
        "from": "CXR",
        "to": "ICN",
-       "departure": "2027-01-04 22:30",
-       "arrival": "2027-01-05 05:25"
+       "departure": "2027-01-11 21:45",
+       "arrival": "2027-01-12 04:25"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTAxIh8KA0lDThIKMjAyNy0wMS0wMRoDQ1hSKgJWSjIDODM3KABqBwgBEgNJQ05yBwgBEgNDWFIaIBIKMjAyNy0wMS0wNCgAagcIARIDQ1hScgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTA4Ih8KA0lDThIKMjAyNy0wMS0wOBoDQ1hSKgJCWDIDMTAzKABqBwgBEgNJQ05yBwgBEgNDWFIaIBIKMjAyNy0wMS0xMSgAagcIARIDQ1hScgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
-   "hotel": null,
-   "errors": [
-    "숙박: Xavia: 인정하는 예약처의 객실 요금이 없어요.",
-    "숙박: Quinter Central Nha Trang: 인정하는 예약처의 객실 요금이 없어요.",
-    "숙박: TTC Hotel Michelia, Nha Trang: 인정하는 예약처의 객실 요금이 없어요."
-   ],
+   "hotel": {
+    "stars": 4,
+    "rating": 4.2,
+    "reviews": 1225,
+    "name": "Alana Beach Hotel",
+    "room": "Deluxe Ocean",
+    "supplier": "Hotels.com",
+    "amount": 200461,
+    "feeReserveKRW": 0,
+    "taxStatus": "included",
+    "quoteLevel": "room",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjZqdOqysCYAxUUqIMHHRo7EdoYACICCAEQDxoCZWY&co=1&gclid=EAIaIQobChMI2anTqsrAmAMVFKiDBx0aOxHaEAoYASAPEgIbfPD_BwE&cid=CAASrwHkaJVXXLIdO2PQYO7p81l36iMu_pQSGfoDQTGzPAnBNmUz-W6iRHPsa6OH7TbbKR6k3yyI7H2p-c53166f4Aou5B8FURRyAnVURNLbJQZ-pPV22d-O0FxdLs7JdRS5hUXYq6KhuxQiC0UXSnyKzlS4JrDvFmLZV_xjVvpA0amwfMKbvvaJDLgXp4mB5gLIMEYkz6jHEi8o5KHWyOpE6GSAh4yksRWrA49_u_6MvBmD&sig=AOD64_3cn0R8my-wxMniuMoCyg8XnTME1w&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChkI5peeta3-1vU1Gg0vZy8xMWI4OHFreWR3EAE?hl=en&gl=kr",
+    "breakfast": "unknown",
+    "cancellation": "free",
+    "zone": "나트랑 시내 해변",
+    "station": "도심 기준점에서 직선 0.9km",
+    "walk": null,
+    "warnings": [
+     "전용 욕실은 판매처 확인 필요",
+     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
+     "금연 여부 확인 필요",
+     "침대 구성 확인 필요",
+     "창문 유무 확인 필요",
+     "객실 면적 확인 필요"
+    ],
+    "observedAt": "2026-12-07T05:39:13.056Z"
+   },
+   "errors": [],
    "hotelSearch": {
     "found": 8,
     "passed": 8,
     "candidates": [
      {
-      "name": "Xavia",
-      "cls": 4,
-      "rating": 4.4,
-      "reviews": 2232,
-      "ok": true
-     },
-     {
-      "name": "Quinter Central Nha Trang",
-      "cls": 5,
-      "rating": 4.4,
-      "reviews": 2782,
-      "ok": true
-     },
-     {
       "name": "TTC Hotel Michelia, Nha Trang",
       "cls": 5,
       "rating": 4.5,
-      "reviews": 2232,
+      "reviews": 2238,
       "ok": true
      },
      {
-      "name": "Queen Ann Hotel",
-      "cls": 5,
-      "rating": 4.7,
-      "reviews": 1949,
+      "name": "Alana Beach Hotel",
+      "cls": 4,
+      "rating": 4.2,
+      "reviews": 1225,
       "ok": true
      },
      {
-      "name": "Annova Nha Trang Hotel",
-      "cls": 5,
-      "rating": 4.8,
-      "reviews": 3187,
+      "name": "Liberty Central Nha Trang Hotel",
+      "cls": 4,
+      "rating": 4.4,
+      "reviews": 2549,
       "ok": true
      },
      {
@@ -2043,17 +2050,31 @@
       "ok": true
      },
      {
-      "name": "Havana Nha Trang Hotel",
+      "name": "Queen Ann Hotel",
       "cls": 5,
-      "rating": 4.5,
-      "reviews": 5367,
+      "rating": 4.7,
+      "reviews": 1952,
       "ok": true
      },
      {
-      "name": "December Hotel",
-      "cls": 5,
+      "name": "Mercure Nha Trang Beach",
+      "cls": 4,
       "rating": 4.8,
-      "reviews": 3183,
+      "reviews": 1531,
+      "ok": true
+     },
+     {
+      "name": "Vinpearl Beachfront Nha Trang",
+      "cls": 5,
+      "rating": 4.9,
+      "reviews": 30985,
+      "ok": true
+     },
+     {
+      "name": "Citadines Bayfront Nha Trang",
+      "cls": 5,
+      "rating": 4.7,
+      "reviews": 3246,
       "ok": true
      }
     ]
@@ -2064,50 +2085,50 @@
    "patternId": "w8-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-01",
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-08",
    "flight": {
-    "amount": 888470,
+    "amount": 1697328,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:37:11.000Z",
+    "observedAt": "2026-12-07T05:39:19.000Z",
     "legs": [
      [
       {
-       "number": "VJ 835",
-       "airline": "Vietjet",
+       "number": "BX 103",
+       "airline": "Air Busan",
        "from": "ICN",
        "to": "CXR",
-       "departure": "2027-01-29 06:45",
-       "arrival": "2027-01-29 09:55"
+       "departure": "2027-02-05 16:50",
+       "arrival": "2027-02-05 20:20"
       }
      ],
      [
       {
-       "number": "RS 116",
-       "airline": "Air Seoul",
+       "number": "7C 2304",
+       "airline": "Jeju Air",
        "from": "CXR",
        "to": "ICN",
-       "departure": "2027-02-01 00:30",
-       "arrival": "2027-02-01 07:25"
+       "departure": "2027-02-08 02:10",
+       "arrival": "2027-02-08 09:05"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTI5Ih8KA0lDThIKMjAyNy0wMS0yORoDQ1hSKgJWSjIDODM1KABqBwgBEgNJQ05yBwgBEgNDWFIaIBIKMjAyNy0wMi0wMSgAagcIARIDQ1hScgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTA1Ih8KA0lDThIKMjAyNy0wMi0wNRoDQ1hSKgJCWDIDMTAzKABqBwgBEgNJQ05yBwgBEgNDWFIaIBIKMjAyNy0wMi0wOCgAagcIARIDQ1hScgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 4,
     "rating": 4.2,
     "reviews": 1225,
     "name": "Alana Beach Hotel",
-    "room": "Standard Double Room, City View",
+    "room": "Deluxe Ocean",
     "supplier": "Expedia.co.uk",
-    "amount": 136604,
+    "amount": 256631,
     "feeReserveKRW": 0,
-    "taxStatus": "unknown",
+    "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiQ4Nvq_K6YAxWXiVAGHR5SBEEYACICCAEQGBoCZGc&co=1&gclid=EAIaIQobChMIkODb6vyumAMVl4lQBh0eUgRBEAoYASADEgKgG_D_BwE&cid=CAASlwHkaNpVwcqIV5sOaOe3DJRdTEFFAxt144-KYXPX49FEE7n5-Z00eL2IPZCIJ_jCZfvAxppYQCaRHgOjEtb3Q2oBUMQqIWxSZ3T50fUQNFA3UZ3CHjTn9IVb2JmNBOm0v-2yP7BsowW3eKsYmM_fIBm4OFRiU0htGR0t0sqicwXVMnCQ0zZf2Tr9fGUCHjhWV9sqM-YRImaS&sig=AOD64_2BFBUVXw52pDfzChH81B6udbNrYg&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZ_t-vysCYAxVSnVAGHTPZAaEYACICCAEQKxoCZGc&co=1&gclid=EAIaIQobChMImf7fr8rAmAMVUp1QBh0z2QGhEAoYASAPEgLHA_D_BwE&cid=CAASlwHkaJ948KtXA52nJcdPTzW7dYVqJelNDKsxNEBmoYPJtr-RCwb-a36nMfZRfp6GKVOiv7rTX3JzqqeDyeT-YiPEfqwj6RJUgqN8YqBWTbGK9LKn-qsR5N1j3OVLHxk9P5slTiAYuSacuxnie-NeMti-XEk300KqVsEcpDR0JGR0lRfKlBwXUGV5krdLUrxg387vZ4UHw10O&sig=AOD64_32duSy58X9vun-A0V8nYwafrSF3Q&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChkI5peeta3-1vU1Gg0vZy8xMWI4OHFreWR3EAE?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
@@ -2118,16 +2139,24 @@
      "전용 욕실은 판매처 확인 필요",
      "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
      "금연 여부 확인 필요",
+     "침대 구성 확인 필요",
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:37:13.760Z"
+    "observedAt": "2026-12-07T05:39:23.388Z"
    },
    "errors": [],
    "hotelSearch": {
     "found": 8,
     "passed": 8,
     "candidates": [
+     {
+      "name": "TTC Hotel Michelia, Nha Trang",
+      "cls": 5,
+      "rating": 4.5,
+      "reviews": 2238,
+      "ok": true
+     },
      {
       "name": "Alana Beach Hotel",
       "cls": 4,
@@ -2136,38 +2165,24 @@
       "ok": true
      },
      {
-      "name": "Quinter Central Nha Trang",
-      "cls": 5,
-      "rating": 4.4,
-      "reviews": 2782,
-      "ok": true
-     },
-     {
-      "name": "Liberty Central Nha Trang Hotel",
-      "cls": 4,
-      "rating": 4.4,
-      "reviews": 2543,
-      "ok": true
-     },
-     {
-      "name": "TTC Hotel Michelia, Nha Trang",
+      "name": "Havana Nha Trang Hotel",
       "cls": 5,
       "rating": 4.5,
-      "reviews": 2232,
+      "reviews": 5383,
       "ok": true
      },
      {
-      "name": "Starcity Bayfront Nha Trang",
+      "name": "Queen Ann Hotel",
       "cls": 5,
-      "rating": 4.6,
-      "reviews": 3064,
+      "rating": 4.7,
+      "reviews": 1952,
       "ok": true
      },
      {
-      "name": "December Hotel",
-      "cls": 5,
+      "name": "Mercure Nha Trang Beach",
+      "cls": 4,
       "rating": 4.8,
-      "reviews": 3183,
+      "reviews": 1531,
       "ok": true
      },
      {
@@ -2178,10 +2193,17 @@
       "ok": true
      },
      {
-      "name": "Queen Ann Hotel",
+      "name": "Vinpearl Beachfront Nha Trang",
       "cls": 5,
-      "rating": 4.7,
-      "reviews": 1949,
+      "rating": 4.9,
+      "reviews": 30985,
+      "ok": true
+     },
+     {
+      "name": "Khách Sạn Sunrise Nha Trang",
+      "cls": 5,
+      "rating": 4.5,
+      "reviews": 1681,
       "ok": true
      }
     ]
@@ -2192,142 +2214,14 @@
    "patternId": "w12-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-02-26",
-   "returnDate": "2027-03-01",
+   "departureDate": "2027-03-05",
+   "returnDate": "2027-03-08",
    "flight": {
-    "amount": 1213968,
+    "amount": 663406,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:37:16.000Z",
-    "legs": [
-     [
-      {
-       "number": "VJ 835",
-       "airline": "Vietjet",
-       "from": "ICN",
-       "to": "CXR",
-       "departure": "2027-02-26 06:45",
-       "arrival": "2027-02-26 09:55"
-      }
-     ],
-     [
-      {
-       "number": "VJ 836",
-       "airline": "Vietjet",
-       "from": "CXR",
-       "to": "ICN",
-       "departure": "2027-03-01 22:30",
-       "arrival": "2027-03-02 05:25"
-      }
-     ]
-    ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTI2Ih8KA0lDThIKMjAyNy0wMi0yNhoDQ1hSKgJWSjIDODM1KABqBwgBEgNJQ05yBwgBEgNDWFIaIBIKMjAyNy0wMy0wMSgAagcIARIDQ1hScgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   "hotel": {
-    "stars": 4,
-    "rating": 4.2,
-    "reviews": 1225,
-    "name": "Alana Beach Hotel",
-    "room": "Standard Double Room, City View",
-    "supplier": "Expedia.co.uk",
-    "amount": 136604,
-    "feeReserveKRW": 0,
-    "taxStatus": "unknown",
-    "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjUsbLt_K6YAxUIlVAGHd4sIhkYACICCAEQAxoCZGc&co=1&ase=2&gclid=EAIaIQobChMI1LGy7fyumAMVCJVQBh3eLCIZEAoYASADEgLPOvD_BwE&cid=CAASlwHkaFLYW3GKMC7A8C6tdtwQ8eDivDG30xroM1ZMh8Sc7R44-MNwDD7t4PL7RANc3mLe18aK1UhMQS2BzaOd4ydz8sttza-nrL-61TdsT-NtVRZ3iLUFEDBlb2MYishWFW4dRcfm3SjiZFfgAe_R6ueVr3ZpDXb1kuYwdBzDcnUW_wfRE_Hfq2GB2CFq1lY84bj43ZJMM6xO&category=acrcp_v1_48&sig=AOD64_240Jo3jPNBFgfTfYPEy-5IQrb3kw&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChkI5peeta3-1vU1Gg0vZy8xMWI4OHFreWR3EAE?hl=en&gl=kr",
-    "breakfast": "unknown",
-    "cancellation": "free",
-    "zone": "나트랑 시내 해변",
-    "station": "도심 기준점에서 직선 0.9km",
-    "walk": null,
-    "warnings": [
-     "전용 욕실은 판매처 확인 필요",
-     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
-     "금연 여부 확인 필요",
-     "창문 유무 확인 필요",
-     "객실 면적 확인 필요"
-    ],
-    "observedAt": "2026-11-30T05:37:19.368Z"
-   },
-   "errors": [],
-   "hotelSearch": {
-    "found": 8,
-    "passed": 8,
-    "candidates": [
-     {
-      "name": "Alana Beach Hotel",
-      "cls": 4,
-      "rating": 4.2,
-      "reviews": 1225,
-      "ok": true
-     },
-     {
-      "name": "Xavia",
-      "cls": 4,
-      "rating": 4.4,
-      "reviews": 2232,
-      "ok": true
-     },
-     {
-      "name": "Quinter Central Nha Trang",
-      "cls": 5,
-      "rating": 4.4,
-      "reviews": 2782,
-      "ok": true
-     },
-     {
-      "name": "Liberty Central Nha Trang Hotel",
-      "cls": 4,
-      "rating": 4.4,
-      "reviews": 2543,
-      "ok": true
-     },
-     {
-      "name": "TTC Hotel Michelia, Nha Trang",
-      "cls": 5,
-      "rating": 4.5,
-      "reviews": 2232,
-      "ok": true
-     },
-     {
-      "name": "Diamond Bay Hotel",
-      "cls": 5,
-      "rating": 4.3,
-      "reviews": 1458,
-      "ok": true
-     },
-     {
-      "name": "Queen Ann Hotel",
-      "cls": 5,
-      "rating": 4.7,
-      "reviews": 1949,
-      "ok": true
-     },
-     {
-      "name": "Citadines Bayfront Nha Trang",
-      "cls": 5,
-      "rating": 4.7,
-      "reviews": 3237,
-      "ok": true
-     }
-    ]
-   }
-  },
-  {
-   "city": "nhatrang",
-   "patternId": "w6-tue-3n",
-   "nights": 3,
-   "adults": 2,
-   "departureDate": "2027-01-12",
-   "returnDate": "2027-01-15",
-   "flight": {
-    "amount": 1062122,
-    "stage": "roundtrip_search",
-    "outboundEcho": "absent",
-    "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:37:22.000Z",
+    "observedAt": "2026-12-07T05:39:25.000Z",
     "legs": [
      [
       {
@@ -2335,8 +2229,8 @@
        "airline": "Vietjet",
        "from": "ICN",
        "to": "CXR",
-       "departure": "2027-01-12 07:00",
-       "arrival": "2027-01-12 10:10"
+       "departure": "2027-03-05 07:00",
+       "arrival": "2027-03-05 10:10"
       }
      ],
      [
@@ -2345,25 +2239,25 @@
        "airline": "Vietjet",
        "from": "CXR",
        "to": "ICN",
-       "departure": "2027-01-15 22:30",
-       "arrival": "2027-01-16 05:25"
+       "departure": "2027-03-08 22:30",
+       "arrival": "2027-03-09 05:25"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTEyIh8KA0lDThIKMjAyNy0wMS0xMhoDQ1hSKgJWSjIDODM3KABqBwgBEgNJQ05yBwgBEgNDWFIaIBIKMjAyNy0wMS0xNSgAagcIARIDQ1hScgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAzLTA1Ih8KA0lDThIKMjAyNy0wMy0wNRoDQ1hSKgJWSjIDODM3KABqBwgBEgNJQ05yBwgBEgNDWFIaIBIKMjAyNy0wMy0wOCgAagcIARIDQ1hScgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 4,
     "rating": 4.2,
     "reviews": 1225,
     "name": "Alana Beach Hotel",
-    "room": "Standard Double Room, City View",
-    "supplier": "Hotels.com",
-    "amount": 140255,
+    "room": "Standard Double City View",
+    "supplier": "Agoda",
+    "amount": 95076,
     "feeReserveKRW": 0,
-    "taxStatus": "unknown",
+    "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjZu7jy_K6YAxVenFAGHfcTJ2cYACICCAEQAhoCZGc&co=1&ase=2&gclid=EAIaIQobChMI2bu48vyumAMVXpxQBh33EydnEAoYAiACEgIte_D_BwE&cid=CAASlwHkaFjiEWCkkA4_q31NxOF0iOvzpRM2__pBZ3C1YWJ4tgDqZz0ZRUfmfL_yEJShcF0d_emHWrCZt3hUUvBOEvHyF9FfchlDO6-kXnKCn6owHs2Gpxa0hkIJt3plyqoo4biPgq_3yGtIBZWZLn_i4hVAyK1Qtrgc87oktM5XtWPh1uDJmkwiBEtkdkKPXJ-cJgls9VkZDcCS&category=acrcp_v1_48&sig=AOD64_0Senk_2KghGosrP1WJTikTNDuKwg&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiU0tiyysCYAxVRUEgAHUakMWAYACICCAEQGxoCY2U&co=1&gclid=EAIaIQobChMIlNLYssrAmAMVUVBIAB1GpDFgEAoYAiACEgI-Q_D_BwE&cid=CAAS0gHkaI2SMNP1hLxYhQBQl0Fn5Xka3f2JZhkk37B6DVwKz52Pa5igeJrCKRXuzFg8g3TRaFKOHuA0-ECwXHSpFaFyeZXlSOe4YwvtM50MG8HUpgcS3vqFxjcZcnkGeYW7F1B2QtF6s-_bSyZ4vgXpJ_0zlsu1l2OHQ2fgm4rTj3aCWhinzWMdW6mMPN1fN4eLsRW7zcFXfZmDdgD3RD5w5n9WkC807-Ml8Y7xqzJKU24iJwlUNWO9j7OqoOh6r8tg_hX4hXO3iTazWHXHfL1kNQTWXT8&sig=AOD64_3odXoVtWD4VA0yiMuzsgk7jVJ_pQ&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChkI5peeta3-1vU1Gg0vZy8xMWI4OHFreWR3EAE?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
@@ -2377,7 +2271,7 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:37:30.038Z"
+    "observedAt": "2026-12-07T05:39:28.956Z"
    },
    "errors": [],
    "hotelSearch": {
@@ -2399,24 +2293,17 @@
       "ok": false
      },
      {
-      "name": "Liberty Central Nha Trang Hotel",
-      "cls": 4,
-      "rating": 4.4,
-      "reviews": 2543,
-      "ok": true
-     },
-     {
-      "name": "Quinter Central Nha Trang",
-      "cls": 5,
-      "rating": 4.4,
-      "reviews": 2782,
-      "ok": true
-     },
-     {
       "name": "TTC Hotel Michelia, Nha Trang",
       "cls": 5,
       "rating": 4.5,
-      "reviews": 2232,
+      "reviews": 2238,
+      "ok": true
+     },
+     {
+      "name": "Liberty Central Nha Trang Hotel",
+      "cls": 4,
+      "rating": 4.4,
+      "reviews": 2549,
       "ok": true
      },
      {
@@ -2427,17 +2314,152 @@
       "ok": true
      },
      {
-      "name": "December Hotel",
+      "name": "Mercure Nha Trang Beach",
+      "cls": 4,
+      "rating": 4.8,
+      "reviews": 1531,
+      "ok": true
+     },
+     {
+      "name": "Havana Nha Trang Hotel",
+      "cls": 5,
+      "rating": 4.5,
+      "reviews": 5383,
+      "ok": true
+     },
+     {
+      "name": "Best Western Premier Marvella Nha Trang Hotel",
+      "cls": 5,
+      "rating": 4.4,
+      "reviews": 729,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "city": "nhatrang",
+   "patternId": "w6-tue-3n",
+   "nights": 3,
+   "adults": 2,
+   "departureDate": "2027-01-19",
+   "returnDate": "2027-01-22",
+   "flight": {
+    "amount": 1050146,
+    "stage": "roundtrip_search",
+    "outboundEcho": "absent",
+    "supplier": "Google Flights",
+    "observedAt": "2026-12-07T05:39:33.000Z",
+    "legs": [
+     [
+      {
+       "number": "RS 115",
+       "airline": "Air Seoul",
+       "from": "ICN",
+       "to": "CXR",
+       "departure": "2027-01-19 20:00",
+       "arrival": "2027-01-19 23:30"
+      }
+     ],
+     [
+      {
+       "number": "VJ 836",
+       "airline": "Vietjet",
+       "from": "CXR",
+       "to": "ICN",
+       "departure": "2027-01-22 22:30",
+       "arrival": "2027-01-23 05:25"
+      }
+     ]
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTE5Ih8KA0lDThIKMjAyNy0wMS0xORoDQ1hSKgJSUzIDMTE1KABqBwgBEgNJQ05yBwgBEgNDWFIaIBIKMjAyNy0wMS0yMigAagcIARIDQ1hScgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   "hotel": {
+    "stars": 4,
+    "rating": 4.2,
+    "reviews": 1225,
+    "name": "Alana Beach Hotel",
+    "room": "Superior Double Room, City View",
+    "supplier": "Expedia.mx",
+    "amount": 168689,
+    "feeReserveKRW": 0,
+    "taxStatus": "included",
+    "quoteLevel": "room",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwif3bW4ysCYAxUMvQMAHWctEboYACICCAEQBxoCb2E&co=1&ase=2&gclid=EAIaIQobChMIn921uMrAmAMVDL0DAB1nLRG6EAoYASAHEgJz1PD_BwE&cid=CAASugHkaKuvmCItaYzkyOgZTI8Xywt086yVu2Ra5cBlxM9BE0BUPKpqjj7J5OUVUjTpG9L-CMIdsyCzaBZOH9vF6ei9lpruOiYpj2dOcfeUj1vDNDxyV4ypMh59ISz6Mc2FpYbieNzxTmutoKewStH6mHIpzpwJV8HaGgATQY0ZJxmMkHGLKRMJ7EG79wAbpbvMhDI5R3RLjE_Jx9nmDu3UUnj9F9U1hCMysESrF0OrJvSMWOJ9xfqF84KwdCo&category=acrcp_v1_48&sig=AOD64_3g5moHMmdG2gMJ28VIsSFXrqiy0w&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChkI5peeta3-1vU1Gg0vZy8xMWI4OHFreWR3EAE?hl=en&gl=kr",
+    "breakfast": "unknown",
+    "cancellation": "free",
+    "zone": "나트랑 시내 해변",
+    "station": "도심 기준점에서 직선 0.9km",
+    "walk": null,
+    "warnings": [
+     "전용 욕실은 판매처 확인 필요",
+     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
+     "금연 여부 확인 필요",
+     "창문 유무 확인 필요",
+     "객실 면적 확인 필요"
+    ],
+    "observedAt": "2026-12-07T05:39:41.761Z"
+   },
+   "errors": [],
+   "hotelSearch": {
+    "found": 8,
+    "passed": 8,
+    "candidates": [
+     {
+      "name": "TTC Hotel Michelia, Nha Trang",
+      "cls": 5,
+      "rating": 4.5,
+      "reviews": 2238,
+      "ok": true
+     },
+     {
+      "name": "Alana Beach Hotel",
+      "cls": 4,
+      "rating": 4.2,
+      "reviews": 1225,
+      "ok": true
+     },
+     {
+      "name": "Mercure Nha Trang Beach",
+      "cls": 4,
+      "rating": 4.8,
+      "reviews": 1531,
+      "ok": true
+     },
+     {
+      "name": "Annova Nha Trang Hotel",
       "cls": 5,
       "rating": 4.8,
-      "reviews": 3183,
+      "reviews": 3198,
       "ok": true
      },
      {
       "name": "Queen Ann Hotel",
       "cls": 5,
       "rating": 4.7,
-      "reviews": 1949,
+      "reviews": 1952,
+      "ok": true
+     },
+     {
+      "name": "Diamond Bay Hotel",
+      "cls": 5,
+      "rating": 4.3,
+      "reviews": 1458,
+      "ok": true
+     },
+     {
+      "name": "Vinpearl Beachfront Nha Trang",
+      "cls": 5,
+      "rating": 4.9,
+      "reviews": 30985,
+      "ok": true
+     },
+     {
+      "name": "Citadines Bayfront Nha Trang",
+      "cls": 5,
+      "rating": 4.7,
+      "reviews": 3246,
       "ok": true
      }
     ]
@@ -2448,55 +2470,55 @@
    "patternId": "w4-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-01",
-   "returnDate": "2027-01-04",
+   "departureDate": "2027-01-08",
+   "returnDate": "2027-01-11",
    "flight": {
-    "amount": 1451600,
+    "amount": 1320616,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:37:31.000Z",
+    "observedAt": "2026-12-07T05:39:44.000Z",
     "legs": [
      [
       {
-       "number": "YP 601",
-       "airline": "Air Premia",
+       "number": "VZ 851",
+       "airline": "Thai Vietjet Air",
        "from": "ICN",
        "to": "BKK",
-       "departure": "2027-01-01 17:15",
-       "arrival": "2027-01-01 21:25"
+       "departure": "2027-01-08 12:10",
+       "arrival": "2027-01-08 16:20"
       }
      ],
      [
       {
-       "number": "YP 602",
-       "airline": "Air Premia",
+       "number": "VZ 850",
+       "airline": "Thai Vietjet Air",
        "from": "BKK",
        "to": "ICN",
-       "departure": "2027-01-04 22:55",
-       "arrival": "2027-01-05 06:15"
+       "departure": "2027-01-11 02:40",
+       "arrival": "2027-01-11 10:00"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTAxIh8KA0lDThIKMjAyNy0wMS0wMRoDQktLKgJZUDIDNjAxKABqBwgBEgNJQ05yBwgBEgNCS0saIBIKMjAyNy0wMS0wNCgAagcIARIDQktLcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTA4Ih8KA0lDThIKMjAyNy0wMS0wOBoDQktLKgJWWjIDODUxKABqBwgBEgNJQ05yBwgBEgNCS0saIBIKMjAyNy0wMS0xMSgAagcIARIDQktLcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 4,
     "rating": 4.3,
-    "reviews": 1912,
-    "name": "La Petite Salil Sukhumvit 11",
-    "room": "Premier Room (High Floor)",
-    "supplier": "Hotels.com",
-    "amount": 481375,
+    "reviews": 2258,
+    "name": "FuramaXclusive Asoke",
+    "room": "Random Room Assigned",
+    "supplier": "Agoda",
+    "amount": 213231,
     "feeReserveKRW": 0,
-    "taxStatus": "included",
+    "taxStatus": "unknown",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiA7aX5_K6YAxWLr2gJHXmlEjQYACICCAEQBhoCd2Y&co=1&gclid=EAIaIQobChMIgO2l-fyumAMVi69oCR15pRI0EAoYAyAEEgIFYfD_BwE&cid=CAASlwHkaNFp_YhAFBh8iNMRDr490Tdjmi5HbG5K5x04WhcRZdtxrnrZkIGm55GG2mpHKuVqVwZuCoOHkjmOy80ie4TWgNIgLWzZe3XAduVXcH3pdOWrlNBKfv90oXi2qQlCDz4-0xNKgrLvmgIaorl0BrC1vFf3N2UZHQ19U7vg_xZg9xtu8iZGuH2icRtvhzG3zDpqRwOCCaqX&sig=AOD64_2xrPhMgjvUIhXwBJmpYUSdl3fRAw&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChcI9qKJr9js6-0XGgsvZy8xdHNjbGZxbRAB?hl=en&gl=kr",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwixqN26ysCYAxWpLNQBHaZ1NYYYACICCAEQIhoCb2E&co=1&gclid=EAIaIQobChMIsajdusrAmAMVqSzUAR2mdTWGEAoYBSAGEgKMGvD_BwE&cid=CAASugHkaPQVAvkI028hfnaaEzTmbB4TpA7lZaO8aEM4WdRzD3ZqQwXZsmLR3_qt6yo0IGciIdt2Gm5F-TAr_5NQlYCaw6qoNr_fFxsAHR8u9Bw_eFCH-w2K1_c5Zp6A3MpT3J15FuQ3lplwN20219zGOcLN3HgZB_Gi1cQh7i6uzwtMAn4LfnG65IKaGfwhHAp3xYgCgy7II4N-aQ9WudegP6tjEnL0lhOyr8YhyQjDqVcI1KDU4jzN-0FnHxI&sig=AOD64_3XbreFAZjb9hlr-PW_aWbH3L9BfQ&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChgItq3zpPqn2sCmARoLL2cvMXZ6cXBxZjEQAQ?hl=en&gl=kr",
     "breakfast": "unknown",
-    "cancellation": "unknown",
+    "cancellation": "free",
     "zone": "아속·수쿰윗 주변",
-    "station": "도심 기준점에서 직선 0.7km",
+    "station": "도심 기준점에서 직선 0.3km",
     "walk": null,
     "warnings": [
      "전용 욕실은 판매처 확인 필요",
@@ -2506,20 +2528,13 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:37:44.403Z"
+    "observedAt": "2026-12-07T05:39:46.582Z"
    },
    "errors": [],
    "hotelSearch": {
     "found": 8,
-    "passed": 5,
+    "passed": 6,
     "candidates": [
-     {
-      "name": "W 21 HOTEL Bangkok",
-      "cls": 3,
-      "rating": 3.6,
-      "reviews": 491,
-      "ok": false
-     },
      {
       "name": "Ostay Asoke Bangkok",
       "cls": 4,
@@ -2528,45 +2543,52 @@
       "ok": false
      },
      {
-      "name": "EM HOME Sukhumvit Bangkok",
-      "cls": 0,
-      "rating": 4.7,
-      "reviews": 37,
+      "name": "FuramaXclusive Asoke",
+      "cls": 4,
+      "rating": 4.3,
+      "reviews": 2258,
+      "ok": true
+     },
+     {
+      "name": "Ambassador Hotel Bangkok",
+      "cls": 4,
+      "rating": 4,
+      "reviews": 12527,
+      "ok": true
+     },
+     {
+      "name": "Kingston Suites Bangkok Sukhumvit 15 by Kingston Hotels",
+      "cls": 4,
+      "rating": 3.9,
+      "reviews": 947,
       "ok": false
      },
      {
-      "name": "La Petite Salil Sukhumvit 11",
+      "name": "Ramada by Wyndham Bangkok Sukhumvit 11",
       "cls": 4,
-      "rating": 4.3,
-      "reviews": 1912,
+      "rating": 4,
+      "reviews": 2306,
+      "ok": true
+     },
+     {
+      "name": "Citadines Sukhumvit 11 Bangkok",
+      "cls": 3,
+      "rating": 4.2,
+      "reviews": 1049,
       "ok": true
      },
      {
       "name": "Asoke Residence Sukhumvit by UHG",
       "cls": 4,
       "rating": 4,
-      "reviews": 1383,
+      "reviews": 1385,
       "ok": true
      },
      {
-      "name": "Solitaire Bangkok Sukhumvit 11 by Kingston Hotels",
+      "name": "Sukhumvit Suites Hotel",
       "cls": 4,
-      "rating": 4.2,
-      "reviews": 3142,
-      "ok": true
-     },
-     {
-      "name": "Ramada by Wyndham Bangkok Sukhumvit 11",
-      "cls": 4,
-      "rating": 4.1,
-      "reviews": 2292,
-      "ok": true
-     },
-     {
-      "name": "Montraj Continent Sukhumvit Bangkok",
-      "cls": 5,
-      "rating": 4.2,
-      "reviews": 2814,
+      "rating": 4.3,
+      "reviews": 1108,
       "ok": true
      }
     ]
@@ -2577,53 +2599,53 @@
    "patternId": "w8-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-01",
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-08",
    "flight": {
-    "amount": 1103148,
+    "amount": 1511626,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:37:52.000Z",
+    "observedAt": "2026-12-07T05:39:49.000Z",
     "legs": [
      [
       {
-       "number": "ZE 511",
-       "airline": "EASTAR JET",
+       "number": "VZ 851",
+       "airline": "Thai Vietjet Air",
        "from": "ICN",
        "to": "BKK",
-       "departure": "2027-01-29 17:05",
-       "arrival": "2027-01-29 21:25"
+       "departure": "2027-02-05 12:10",
+       "arrival": "2027-02-05 16:20"
       }
      ],
      [
       {
-       "number": "ZE 512",
-       "airline": "EASTAR JET",
+       "number": "VZ 850",
+       "airline": "Thai Vietjet Air",
        "from": "BKK",
        "to": "ICN",
-       "departure": "2027-02-01 22:25",
-       "arrival": "2027-02-02 06:20"
+       "departure": "2027-02-08 02:40",
+       "arrival": "2027-02-08 10:00"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTI5Ih8KA0lDThIKMjAyNy0wMS0yORoDQktLKgJaRTIDNTExKABqBwgBEgNJQ05yBwgBEgNCS0saIBIKMjAyNy0wMi0wMSgAagcIARIDQktLcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTA1Ih8KA0lDThIKMjAyNy0wMi0wNRoDQktLKgJWWjIDODUxKABqBwgBEgNJQ05yBwgBEgNCS0saIBIKMjAyNy0wMi0wOCgAagcIARIDQktLcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 4,
-    "rating": 4.3,
-    "reviews": 2239,
-    "name": "FuramaXclusive Asoke",
-    "room": "Deluxe Room",
-    "supplier": "Trip.com",
-    "amount": 211564,
+    "rating": 4,
+    "reviews": 2316,
+    "name": "Galleria 10 Hotel Bangkok",
+    "room": "Twin Deluxe",
+    "supplier": "Agoda",
+    "amount": 260954,
     "feeReserveKRW": 0,
     "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiq1tCA_a6YAxVLJkQIHYlMMsYYACICCAEQFhoCZHo&co=1&ase=2&gclid=EAIaIQobChMIqtbQgP2umAMVSyZECB2JTDLGEAoYAiACEgKHsvD_BwE&cid=CAAS0gHkaFmCeoLZ7OSOTPIunsDOAlWqmzQP3IeiFjmy3wHRH2vaurAZzn7BFWCkz0zMzh4zZI_xp5GdyfCNStylnKHlceqEPnEDvLA-aOhmOqdYNtht1Iq1AmFxVAVR1MEzx2_u9qhR8zXdv3qwg7py3-x12EiM-z1tEmXYSdF3ulXi7IyVAX9CGo4k5gDC6vvEiQJQ1h4I_3iY924T-IvfHV1XC15-bXK-BNsb6hxFL7bypQPCAHHdUBPuNCiRHWKoQZYmzB0ZNrDLNMQo6gR3Jm5xdm8&category=acrcp_v1_48&sig=AOD64_0UuD4gM3w2yKURb1BgLx31d6etjQ&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChgItq3zpPqn2sCmARoLL2cvMXZ6cXBxZjEQAQ?hl=en&gl=kr",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi7puu_ysCYAxWZowMAHTu3OhYYACICCAEQFhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIu6brv8rAmAMVmaMDAB07tzoWEAoYAiAEEgIJFPD_BwE&cid=CAAS0gHkaE8JjCpbHwX5gryhs90-nCKtkn42eB3pWKUGiHP4bbdPjEnb2Eu4E2xABd0yTQm54Ju_BtsfYtwJEKyWt9jnrxSD-J3dG4rAJhIOVH1D2mcEE5qfYUJfFTaG5njF7BDpRjpTK7rvGLjdonAucuBFBH2yLL62GYdlLxNreKgE0Ls0zbhLlmXflR6kshB3eOfZVB5LsCMhxzwYgGLRazR-kz_eJKz7xzkbO2HWeCkgX-7iDXNztjgUhbRLWr7sSC-uEIe-HFLADMWKBN3zCF8RmiY&category=acrcp_v1_48&sig=AOD64_2gCzFB81eNiMoznRe-hEnO_NqGQA&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChgI-LzbpJL8nNX0ARoLL2cvMXRzbGc1M3oQAQ?hl=en&gl=kr",
     "breakfast": "unknown",
-    "cancellation": "unknown",
+    "cancellation": "free",
     "zone": "아속·수쿰윗 주변",
     "station": "도심 기준점에서 직선 0.3km",
     "walk": null,
@@ -2631,16 +2653,15 @@
      "전용 욕실은 판매처 확인 필요",
      "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
      "금연 여부 확인 필요",
-     "침대 구성 확인 필요",
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:37:59.887Z"
+    "observedAt": "2026-12-07T05:39:57.311Z"
    },
    "errors": [],
    "hotelSearch": {
     "found": 8,
-    "passed": 6,
+    "passed": 5,
     "candidates": [
      {
       "name": "Ostay Asoke Bangkok",
@@ -2650,52 +2671,52 @@
       "ok": false
      },
      {
-      "name": "FuramaXclusive Asoke",
+      "name": "Uno Express Asoke Sukhumvit Bangkok",
+      "cls": 3,
+      "rating": 4.5,
+      "reviews": 47,
+      "ok": false
+     },
+     {
+      "name": "Galleria 10 Hotel Bangkok",
       "cls": 4,
-      "rating": 4.3,
-      "reviews": 2239,
+      "rating": 4,
+      "reviews": 2316,
       "ok": true
      },
      {
-      "name": "Asoke Residence Sukhumvit by UHG",
+      "name": "FuramaXclusive Asoke",
       "cls": 4,
-      "rating": 4,
-      "reviews": 1383,
+      "rating": 4.3,
+      "reviews": 2258,
       "ok": true
      },
      {
       "name": "Ramada by Wyndham Bangkok Sukhumvit 11",
       "cls": 4,
-      "rating": 4.1,
-      "reviews": 2292,
+      "rating": 4,
+      "reviews": 2306,
+      "ok": true
+     },
+     {
+      "name": "Ambassador Hotel Bangkok",
+      "cls": 4,
+      "rating": 4,
+      "reviews": 12527,
       "ok": true
      },
      {
       "name": "Kingston Suites Bangkok Sukhumvit 15 by Kingston Hotels",
       "cls": 4,
       "rating": 3.9,
-      "reviews": 944,
+      "reviews": 947,
       "ok": false
-     },
-     {
-      "name": "Ambassador Hotel Bangkok",
-      "cls": 4,
-      "rating": 4,
-      "reviews": 12506,
-      "ok": true
-     },
-     {
-      "name": "Admiral Premier Bangkok",
-      "cls": 4,
-      "rating": 4.1,
-      "reviews": 1148,
-      "ok": true
      },
      {
       "name": "Citadines Sukhumvit 11 Bangkok",
       "cls": 3,
       "rating": 4.2,
-      "reviews": 1047,
+      "reviews": 1049,
       "ok": true
      }
     ]
@@ -2706,184 +2727,55 @@
    "patternId": "w12-fri-3n",
    "nights": 3,
    "adults": 2,
-   "departureDate": "2027-02-26",
-   "returnDate": "2027-03-01",
+   "departureDate": "2027-03-05",
+   "returnDate": "2027-03-08",
    "flight": {
-    "amount": 1412600,
+    "amount": 1029200,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:38:02.000Z",
+    "observedAt": "2026-12-07T05:40:04.000Z",
     "legs": [
      [
       {
-       "number": "LJ 1",
-       "airline": "Jin Air",
+       "number": "TG 659",
+       "airline": "THAI",
        "from": "ICN",
        "to": "BKK",
-       "departure": "2027-02-26 17:20",
-       "arrival": "2027-02-26 21:35"
+       "departure": "2027-03-05 09:35",
+       "arrival": "2027-03-05 13:30"
       }
      ],
      [
       {
-       "number": "LJ 2",
-       "airline": "Jin Air",
+       "number": "TG 652",
+       "airline": "THAI",
        "from": "BKK",
        "to": "ICN",
-       "departure": "2027-03-01 22:50",
-       "arrival": "2027-03-02 06:05"
+       "departure": "2027-03-08 08:00",
+       "arrival": "2027-03-08 15:25"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAho_EgoyMDI3LTAyLTI2Ih0KA0lDThIKMjAyNy0wMi0yNhoDQktLKgJMSjIBMSgAagcIARIDSUNOcgcIARIDQktLGiASCjIwMjctMDMtMDEoAGoHCAESA0JLS3IHCAESA0lDTkABQAFIAXABmAEB&tfu=EgIIAQ"
-   },
-   "hotel": {
-    "stars": 4,
-    "rating": 4.3,
-    "reviews": 2239,
-    "name": "FuramaXclusive Asoke",
-    "room": "Premier",
-    "supplier": "Agoda",
-    "amount": 256206,
-    "feeReserveKRW": 0,
-    "taxStatus": "included",
-    "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiavbCE_a6YAxUpHmgBHZVaFqgYACICCAEQJxoCb2E&co=1&gclid=EAIaIQobChMImr2whP2umAMVKR5oAR2VWhaoEAoYBiAGEgIb9PD_BwE&cid=CAAS0gHkaAUzj5VrxwM-5Vc2TZfxs2Ak7vBn73TMBhO7_36cMZjOksrWLf2qvPe0IRtVGlwNDUL8XwOxk6mGeqSuEhpBYkInRl78-DaWsS--LOG5jB6JJgwaT5sq4GcROhXakn4lCKQNlwJVYY5Mi9mXCMI0WAWDnoBq4FU01euA5Gp1WCg7F8AqIWtsc2IRVjiQWFqdKGr8sg_ekjGCfAJAtU8rFxpXWtO4Z59yad1-RVOPFuq6ENdk6WTl4I9f0eoH1Q5g5X69qUs8ZerxFbjE7mxAPcg&sig=AOD64_2G-4Zns_A-LkqBNXv9Rlfz_YtdQg&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChgItq3zpPqn2sCmARoLL2cvMXZ6cXBxZjEQAQ?hl=en&gl=kr",
-    "breakfast": "unknown",
-    "cancellation": "free",
-    "zone": "아속·수쿰윗 주변",
-    "station": "도심 기준점에서 직선 0.3km",
-    "walk": null,
-    "warnings": [
-     "전용 욕실은 판매처 확인 필요",
-     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
-     "금연 여부 확인 필요",
-     "침대 구성 확인 필요",
-     "창문 유무 확인 필요",
-     "객실 면적 확인 필요"
-    ],
-    "observedAt": "2026-11-30T05:38:07.695Z"
-   },
-   "errors": [],
-   "hotelSearch": {
-    "found": 8,
-    "passed": 4,
-    "candidates": [
-     {
-      "name": "Ostay Asoke Bangkok",
-      "cls": 4,
-      "rating": 3.9,
-      "reviews": 123,
-      "ok": false
-     },
-     {
-      "name": "EM HOME Sukhumvit Bangkok",
-      "cls": 0,
-      "rating": 4.7,
-      "reviews": 37,
-      "ok": false
-     },
-     {
-      "name": "Uno Express Asoke Sukhumvit Bangkok",
-      "cls": 3,
-      "rating": 4.5,
-      "reviews": 46,
-      "ok": false
-     },
-     {
-      "name": "FuramaXclusive Asoke",
-      "cls": 4,
-      "rating": 4.3,
-      "reviews": 2239,
-      "ok": true
-     },
-     {
-      "name": "Asoke Residence Sukhumvit by UHG",
-      "cls": 4,
-      "rating": 4,
-      "reviews": 1383,
-      "ok": true
-     },
-     {
-      "name": "Ramada by Wyndham Bangkok Sukhumvit 11",
-      "cls": 4,
-      "rating": 4.1,
-      "reviews": 2292,
-      "ok": true
-     },
-     {
-      "name": "Kingston Suites Bangkok Sukhumvit 15 by Kingston Hotels",
-      "cls": 4,
-      "rating": 3.9,
-      "reviews": 944,
-      "ok": false
-     },
-     {
-      "name": "Ambassador Hotel Bangkok",
-      "cls": 4,
-      "rating": 4,
-      "reviews": 12506,
-      "ok": true
-     }
-    ]
-   }
-  },
-  {
-   "city": "bangkok",
-   "patternId": "w6-tue-3n",
-   "nights": 3,
-   "adults": 2,
-   "departureDate": "2027-01-12",
-   "returnDate": "2027-01-15",
-   "flight": {
-    "amount": 1384000,
-    "stage": "roundtrip_search",
-    "outboundEcho": "absent",
-    "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:38:15.000Z",
-    "legs": [
-     [
-      {
-       "number": "7C 2503",
-       "airline": "Jeju Air",
-       "from": "ICN",
-       "to": "BKK",
-       "departure": "2027-01-12 19:30",
-       "arrival": "2027-01-12 23:50"
-      }
-     ],
-     [
-      {
-       "number": "7C 2504",
-       "airline": "Jeju Air",
-       "from": "BKK",
-       "to": "ICN",
-       "departure": "2027-01-15 01:00",
-       "arrival": "2027-01-15 08:25"
-      }
-     ]
-    ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpCEgoyMDI3LTAxLTEyIiAKA0lDThIKMjAyNy0wMS0xMhoDQktLKgI3QzIEMjUwMygAagcIARIDSUNOcgcIARIDQktLGiASCjIwMjctMDEtMTUoAGoHCAESA0JLS3IHCAESA0lDTkABQAFIAXABmAEB&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAzLTA1Ih8KA0lDThIKMjAyNy0wMy0wNRoDQktLKgJURzIDNjU5KABqBwgBEgNJQ05yBwgBEgNCS0saIBIKMjAyNy0wMy0wOCgAagcIARIDQktLcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 4,
     "rating": 4,
-    "reviews": 12506,
-    "name": "Ambassador Hotel Bangkok",
-    "room": "Standard Twin Bed Square Wing",
+    "reviews": 2306,
+    "name": "Ramada by Wyndham Bangkok Sukhumvit 11",
+    "room": "Standard Queen Room",
     "supplier": "Agoda",
-    "amount": 258037,
+    "amount": 199535,
     "feeReserveKRW": 0,
     "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiAqtGP_a6YAxWMkmYCHYXsITQYACICCAEQCxoCc20&co=1&ase=2&gclid=EAIaIQobChMIgKrRj_2umAMVjJJmAh2F7CE0EAoYAyALEgIlvvD_BwE&cid=CAASugHkaPXmR9GR5_1Fog6bXxFL6o7MB193P-uLya7hKotvMxm1OxdrsOSozMPhSh3wui7eaF3sEKFU0Vu9VI9Ic2YQcRkWzlrQWid3YUXMXv93n0Jh9ghhoFNMEEtVLo9m0nARqYqrSSJEOE3xVAhKd3JPGxuPeulfBtI-vi0liG4JrsznkgUjH30EiNAJUxuOEAxb6eBg75a9qQ8rHNSIQVU__9XApS-_pJZbmECiAOkK6a-IPMWjAtino3A&category=acrcp_v1_48&sig=AOD64_1cu1mgNnscX9trHEtN7dSO4BKm7g&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChgIqpSUrvX_0KYWGgwvZy8xeWdscGYwcWwQAQ?hl=en&gl=kr",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjvx8DKysCYAxUWcn8AHSLeGAsYACICCAEQFBoCb2E&co=1&ase=2&gclid=EAIaIQobChMI78fAysrAmAMVFnJ_AB0i3hgLEAoYAyAHEgKETvD_BwE&cid=CAASugHkaIgn3pR0Q_1F6Ry0nrbp7Qz9bu_v1XCoHM2e82Ngqc6qAM2cayP-vh9xIvaMi7rcmYCTKI8CX8j5xBaKRdwU9-2bvBt52OW548TAB0leZ0TF8Lh9nYUJwgV1Zb6H-7J50NftZmuhwlCa4vPSyaaKpRy0vtUhu_KoM9RUIZJQFxMX_vCICK1MPudfbcZVV6HMfqAdYR7LWhSSxeGT_B6vY5-s5ve_4QmFL8OxhmSLds49JTw9LVBYYtM&category=acrcp_v1_48&sig=AOD64_2FiubGsIjy3CwbPHXvdJRQ0Wdz3g&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChkIwru2y8jB5ImKARoML2cvMXE2MmdjYjRiEAE?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
     "zone": "아속·수쿰윗 주변",
-    "station": "도심 기준점에서 직선 0.6km",
+    "station": "도심 기준점에서 직선 0.5km",
     "walk": null,
     "warnings": [
      "전용 욕실은 판매처 확인 필요",
@@ -2892,7 +2784,7 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:38:25.389Z"
+    "observedAt": "2026-12-07T05:40:18.315Z"
    },
    "errors": [],
    "hotelSearch": {
@@ -2907,111 +2799,111 @@
       "ok": false
      },
      {
-      "name": "Ambassador Hotel Bangkok",
-      "cls": 4,
-      "rating": 4,
-      "reviews": 12506,
-      "ok": true
-     },
-     {
       "name": "Kingston Suites Bangkok Sukhumvit 15 by Kingston Hotels",
       "cls": 4,
       "rating": 3.9,
-      "reviews": 944,
+      "reviews": 947,
       "ok": false
+     },
+     {
+      "name": "Ramada by Wyndham Bangkok Sukhumvit 11",
+      "cls": 4,
+      "rating": 4,
+      "reviews": 2306,
+      "ok": true
      },
      {
       "name": "Asoke Residence Sukhumvit by UHG",
       "cls": 4,
       "rating": 4,
-      "reviews": 1383,
+      "reviews": 1385,
       "ok": true
      },
      {
-      "name": "Citadines Sukhumvit 11 Bangkok",
-      "cls": 3,
-      "rating": 4.2,
-      "reviews": 1047,
-      "ok": true
-     },
-     {
-      "name": "Ramada by Wyndham Bangkok Sukhumvit 11",
+      "name": "Admiral Premier Bangkok",
       "cls": 4,
       "rating": 4.1,
-      "reviews": 2292,
+      "reviews": 1150,
       "ok": true
      },
      {
-      "name": "Sukhumvit Suites Hotel",
+      "name": "Ambassador Hotel Bangkok",
+      "cls": 4,
+      "rating": 4,
+      "reviews": 12527,
+      "ok": true
+     },
+     {
+      "name": "NIGHT Hotel Bangkok - Asoke Sukhumvit 15",
       "cls": 4,
       "rating": 4.3,
-      "reviews": 1105,
+      "reviews": 2454,
       "ok": true
      },
      {
       "name": "Solitaire Bangkok Sukhumvit 11 by Kingston Hotels",
       "cls": 4,
       "rating": 4.2,
-      "reviews": 3142,
+      "reviews": 3150,
       "ok": true
      }
     ]
    }
   },
   {
-   "city": "paris",
-   "patternId": "w8-fri-7n",
-   "nights": 7,
+   "city": "bangkok",
+   "patternId": "w6-tue-3n",
+   "nights": 3,
    "adults": 2,
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-05",
+   "departureDate": "2027-01-19",
+   "returnDate": "2027-01-22",
    "flight": {
-    "amount": 2442400,
+    "amount": 1201040,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:38:38.000Z",
+    "observedAt": "2026-12-07T05:40:22.000Z",
     "legs": [
      [
       {
-       "number": "TW 401",
-       "airline": "Trinity Airways",
+       "number": "VZ 851",
+       "airline": "Thai Vietjet Air",
        "from": "ICN",
-       "to": "CDG",
-       "departure": "2027-01-29 09:50",
-       "arrival": "2027-01-29 16:50"
+       "to": "BKK",
+       "departure": "2027-01-19 12:10",
+       "arrival": "2027-01-19 16:20"
       }
      ],
      [
       {
-       "number": "TW 402",
-       "airline": "Trinity Airways",
-       "from": "CDG",
+       "number": "VZ 850",
+       "airline": "Thai Vietjet Air",
+       "from": "BKK",
        "to": "ICN",
-       "departure": "2027-02-05 19:30",
-       "arrival": "2027-02-06 16:05"
+       "departure": "2027-01-22 02:40",
+       "arrival": "2027-01-22 10:00"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTI5Ih8KA0lDThIKMjAyNy0wMS0yORoDQ0RHKgJUVzIDNDAxKABqBwgBEgNJQ05yBwgBEgNDREcaIBIKMjAyNy0wMi0wNSgAagcIARIDQ0RHcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTE5Ih8KA0lDThIKMjAyNy0wMS0xORoDQktLKgJWWjIDODUxKABqBwgBEgNJQ05yBwgBEgNCS0saIBIKMjAyNy0wMS0yMigAagcIARIDQktLcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 3,
     "rating": 4,
-    "reviews": 878,
-    "name": "Citadines Montmartre Paris",
-    "room": "Studio",
-    "supplier": "Expedia.mx",
-    "amount": 1371204,
+    "reviews": 1301,
+    "name": "Fx Hotel Metrolink Makkasan",
+    "room": "Superior Room",
+    "supplier": "Trip.com",
+    "amount": 164516,
     "feeReserveKRW": 0,
     "taxStatus": "unknown",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjH47iU_a6YAxVdvQMAHXlsDNIYACICCAEQAhoCb2E&co=1&gclid=EAIaIQobChMIx-O4lP2umAMVXb0DAB15bAzSEAoYASACEgJUf_D_BwE&cid=CAASugHkaEYrxBzcw2h0ECySrQum2vfs3THl_xz-9hepQM58G7IbeX6IyxDLIaBB3h5oQSOiUq_4Ua2OXJptWfGzNT0IFERbBSaWa5swg1dnDWcS8278jhzoBh-Hf7WbW7m6ocKDgyrxeGu0xNAukPFcotA8U0tIgjYFwYVPwbYdmR8FemYyNQZ-g6puhvCN7lSmRslRRIveT_8ynuwpEfWJ6xgBmBctWf-B4MDtioZz7po4qD-X9Nv32SVzjoo&sig=AOD64_0sf7Hek5vubttYMIkwzqb5XLFolQ&adurl",
-    "pageLink": "https://www.google.com/travel/hotels/entity/ChgIrsfTp-iS897zARoLL2cvMXRmcTN6YnkQAQ?hl=en&gl=kr",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZu77NysCYAxWp00QHHTWhGSUYACICCAEQBhoCZWY&co=1&gclid=EAIaIQobChMImbu-zcrAmAMVqdNEBx01oRklEAoYAiADEgKlDvD_BwE&cid=CAASlwHkaMr74kiltPdyT4D7BS-grDUdlNOC6T0W-hwy4vdEy_iU4kIB4l073at9bnQzNQKXAP6LDY9EANMRY1vX7EAo3NTHA1xhuyAdboPwL706R5Twvips0byfLqmW111Yjb5T6-OovvmaXYGPBxhAPx8r9apOTbjjYVfSDwf5Rjh1bqwlbj1EERoY0dLC3C2BRibiU5T3RQse&sig=AOD64_3JLKSwPdb7jT_rNumeEN8MYXW9rg&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChgIkNis2vqTr-HdARoLL2cvMXZtX3ZibGwQAQ?hl=en&gl=kr",
     "breakfast": "unknown",
-    "cancellation": "unknown",
-    "zone": "파리 중심부",
-    "station": "도심 기준점에서 직선 3.5km",
+    "cancellation": "free",
+    "zone": "아속·수쿰윗 주변",
+    "station": "도심 기준점에서 직선 1.3km",
     "walk": null,
     "warnings": [
      "전용 욕실은 판매처 확인 필요",
@@ -3021,7 +2913,7 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:38:41.096Z"
+    "observedAt": "2026-12-07T05:40:26.108Z"
    },
    "errors": [],
    "hotelSearch": {
@@ -3029,25 +2921,168 @@
     "passed": 5,
     "candidates": [
      {
-      "name": "Glint Paris",
-      "cls": 0,
-      "rating": 4.5,
-      "reviews": 3377,
+      "name": "Ostay Asoke Bangkok",
+      "cls": 4,
+      "rating": 3.9,
+      "reviews": 123,
       "ok": false
      },
      {
-      "name": "Citadines Montmartre Paris",
+      "name": "iCheck inn Sukhumvit 19",
+      "cls": 3,
+      "rating": 3.9,
+      "reviews": 289,
+      "ok": false
+     },
+     {
+      "name": "Fx Hotel Metrolink Makkasan",
       "cls": 3,
       "rating": 4,
-      "reviews": 878,
+      "reviews": 1301,
       "ok": true
      },
      {
-      "name": "Atn Hotel",
+      "name": "Narawad Boutique Hotel",
       "cls": 3,
-      "rating": 4,
-      "reviews": 577,
+      "rating": 4.2,
+      "reviews": 274,
       "ok": true
+     },
+     {
+      "name": "Asoke Residence Sukhumvit by UHG",
+      "cls": 4,
+      "rating": 4,
+      "reviews": 1385,
+      "ok": true
+     },
+     {
+      "name": "Ramada by Wyndham Bangkok Sukhumvit 11",
+      "cls": 4,
+      "rating": 4,
+      "reviews": 2306,
+      "ok": true
+     },
+     {
+      "name": "FuramaXclusive Asoke",
+      "cls": 4,
+      "rating": 4.3,
+      "reviews": 2258,
+      "ok": true
+     },
+     {
+      "name": "Uno Express Asoke Sukhumvit Bangkok",
+      "cls": 3,
+      "rating": 4.5,
+      "reviews": 47,
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "city": "paris",
+   "patternId": "w8-fri-7n",
+   "nights": 7,
+   "adults": 2,
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-12",
+   "flight": {
+    "amount": 3225800,
+    "stage": "roundtrip_search",
+    "outboundEcho": "absent",
+    "supplier": "Google Flights",
+    "observedAt": "2026-12-07T05:40:28.000Z",
+    "legs": [
+     [
+      {
+       "number": "TW 401",
+       "airline": "Trinity Airways",
+       "from": "ICN",
+       "to": "CDG",
+       "departure": "2027-02-05 09:50",
+       "arrival": "2027-02-05 16:50"
+      }
+     ],
+     [
+      {
+       "number": "TW 402",
+       "airline": "Trinity Airways",
+       "from": "CDG",
+       "to": "ICN",
+       "departure": "2027-02-12 19:30",
+       "arrival": "2027-02-13 16:05"
+      }
+     ]
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTA1Ih8KA0lDThIKMjAyNy0wMi0wNRoDQ0RHKgJUVzIDNDAxKABqBwgBEgNJQ05yBwgBEgNDREcaIBIKMjAyNy0wMi0xMigAagcIARIDQ0RHcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   "hotel": {
+    "stars": 3,
+    "rating": 4.3,
+    "reviews": 680,
+    "name": "Hôtel des Ecrivains",
+    "room": "Classic Double Room, City View",
+    "supplier": "Expedia.co.uk",
+    "amount": 1262590,
+    "feeReserveKRW": 0,
+    "taxStatus": "unknown",
+    "quoteLevel": "room",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwj76t7RysCYAxW6lFAGHfjuLcwYACICCAEQDRoCZGc&co=1&ase=2&gclid=EAIaIQobChMI--re0crAmAMVupRQBh347i3MEAoYASADEgJbU_D_BwE&cid=CAASlwHkaBJZtuBqAsXeAHX_7dtGDIh4k1EsyXDWvv_f-6pSvhrebD0gbyrpVJ8_UtapXGugVtazwDEyEgGO2inKE9zsX3xy_1F4pY_Um-iwx7T4daQp6AwxenMBxhjIJ7DnoXkCqGNtSHxS4ViAbwKJyUY3HkwBiAkjvXfQW9Eg1XUq3rEtWuvgYAP5ocR5AIBFMXQuqVZngJMr&category=acrcp_v1_48&sig=AOD64_24Q78C6SmmHGGzQ6rVVLTs0EIieQ&adurl",
+    "pageLink": "https://www.google.com/travel/hotels/entity/ChgIpJehyqTr_utoGgwvZy8xMmNwaGpxenoQAQ?hl=en&gl=kr",
+    "breakfast": "unknown",
+    "cancellation": "unknown",
+    "zone": "파리 중심부",
+    "station": "도심 기준점에서 직선 2.6km",
+    "walk": null,
+    "warnings": [
+     "전용 욕실은 판매처 확인 필요",
+     "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
+     "금연 여부 확인 필요",
+     "창문 유무 확인 필요",
+     "객실 면적 확인 필요",
+     "취소 조건 확인 필요"
+    ],
+    "observedAt": "2026-12-07T05:40:35.011Z"
+   },
+   "errors": [],
+   "hotelSearch": {
+    "found": 8,
+    "passed": 3,
+    "candidates": [
+     {
+      "name": "Generator Paris",
+      "cls": 0,
+      "rating": 4.1,
+      "reviews": 9545,
+      "ok": false
+     },
+     {
+      "name": "Le Regent Montmartre",
+      "cls": 0,
+      "rating": 3.9,
+      "reviews": 1491,
+      "ok": false
+     },
+     {
+      "name": "Glint Paris",
+      "cls": 0,
+      "rating": 4.5,
+      "reviews": 3404,
+      "ok": false
+     },
+     {
+      "name": "Moxy Paris La Villette",
+      "cls": 4,
+      "rating": 3.9,
+      "reviews": 1391,
+      "ok": false
+     },
+     {
+      "name": "The People",
+      "cls": 0,
+      "rating": 4,
+      "reviews": 1983,
+      "ok": false
      },
      {
       "name": "Hôtel des Ecrivains",
@@ -3057,31 +3092,17 @@
       "ok": true
      },
      {
-      "name": "Avalon Hotel Paris Gare du Nord",
+      "name": "Piapia Hotel",
       "cls": 3,
-      "rating": 3.7,
-      "reviews": 1681,
-      "ok": false
-     },
-     {
-      "name": "Hôtel Eiffel Capitol",
-      "cls": 3,
-      "rating": 3.9,
-      "reviews": 763,
-      "ok": false
-     },
-     {
-      "name": "Hôtel Astoria - Astotel",
-      "cls": 3,
-      "rating": 4.5,
-      "reviews": 1473,
+      "rating": 4.6,
+      "reviews": 661,
       "ok": true
      },
      {
-      "name": "Best Western Premier Faubourg 88",
-      "cls": 4,
-      "rating": 4.3,
-      "reviews": 772,
+      "name": "Best Western Hôtel Opéra Drouot",
+      "cls": 3,
+      "rating": 4.1,
+      "reviews": 849,
       "ok": true
      }
     ]
@@ -3092,14 +3113,14 @@
    "patternId": "w16-fri-7n",
    "nights": 7,
    "adults": 2,
-   "departureDate": "2027-03-26",
-   "returnDate": "2027-04-02",
+   "departureDate": "2027-04-02",
+   "returnDate": "2027-04-09",
    "flight": {
-    "amount": 3035400,
+    "amount": 3412400,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:38:51.000Z",
+    "observedAt": "2026-12-07T05:40:37.000Z",
     "legs": [
      [
       {
@@ -3107,8 +3128,8 @@
        "airline": "Air France",
        "from": "ICN",
        "to": "CDG",
-       "departure": "2027-03-26 13:20",
-       "arrival": "2027-03-26 19:45"
+       "departure": "2027-04-02 12:25",
+       "arrival": "2027-04-02 19:25"
       }
      ],
      [
@@ -3117,25 +3138,25 @@
        "airline": "Air France",
        "from": "CDG",
        "to": "ICN",
-       "departure": "2027-04-02 14:40",
-       "arrival": "2027-04-03 09:35"
+       "departure": "2027-04-09 15:25",
+       "arrival": "2027-04-10 10:20"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAzLTI2Ih8KA0lDThIKMjAyNy0wMy0yNhoDQ0RHKgJBRjIDMjY3KABqBwgBEgNJQ05yBwgBEgNDREcaIBIKMjAyNy0wNC0wMigAagcIARIDQ0RHcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTA0LTAyIh8KA0lDThIKMjAyNy0wNC0wMhoDQ0RHKgJBRjIDMjY3KABqBwgBEgNJQ05yBwgBEgNDREcaIBIKMjAyNy0wNC0wOSgAagcIARIDQ0RHcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 3,
     "rating": 4.4,
-    "reviews": 277,
+    "reviews": 278,
     "name": "Résidhome Quai d'Ivry",
     "room": "Apartment, 1 Queen Bed with Sofa bed",
-    "supplier": "Expedia.mx",
-    "amount": 1679474,
+    "supplier": "Expedia.co.uk",
+    "amount": 1674828,
     "feeReserveKRW": 0,
     "taxStatus": "unknown",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwil5MGb_a6YAxXQLtQBHcknBzIYACICCAEQBhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIpeTBm_2umAMV0C7UAR3JJwcyEAoYASAGEgKwsfD_BwE&cid=CAASugHkaHr-yWfh0s2tA4zF0HOoTjJPBHowtCIYwBS26dmrtUd4-vXXw8smWrNASLSuq45eh2Nd5VjRfBjMkcJCNdQbKWqwKEGESvsxuE7UBFewNktlTnjDMTgb3imGPD4wAZRqQtLHqIQjwVNYByaLoa24l9T67rpc07iz78jkBRp05V6f0Q1s5OS14QrUPyZmdiB7ny2EQMc4G_HArsvk4GONHYwaChIVvcsYDnDq1MyR4QucbO8gOYm5sAY&category=acrcp_v1_48&sig=AOD64_0OktfMZkUeozZwETnsXth_sZjfGw&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwirtbLWysCYAxXji4MHHf5mIhMYACICCAEQChoCZWY&co=1&gclid=EAIaIQobChMIq7Wy1srAmAMV44uDBx3-ZiITEAoYASAFEgKxOPD_BwE&cid=CAASrwHkaPDC8Tj0Q_wNL2p2_ElK210Vn04ofiTEmUAFCw7Bzjcvhnecx6ZH-QOaw7DBLIv4xaqVN00QP4Unmf33e3onqBEAkFuCtqx0GXWcNDgGybZmXfgHcJURwnKuL2Kw7AKT0xWP6cIfF2liW76rJ4rxNVj2nPLmzrbYb2PaZ9Zo89Al5BmNijbU1GIBokBUnM92c0nG_V5zbVUJ3FTKVAj-4XU45XOd3JsUlMzd0COD&sig=AOD64_162fe03ieuQeNPvOi71XkPF_oOPg&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChkIgO3Avq6Mid4XGg0vZy8xMXM3cDRzYmp3EAE?hl=en&gl=kr",
     "breakfast": "unknown",
     "cancellation": "free",
@@ -3149,7 +3170,7 @@
      "창문 유무 확인 필요",
      "객실 면적 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:38:55.984Z"
+    "observedAt": "2026-12-07T05:40:44.866Z"
    },
    "errors": [],
    "hotelSearch": {
@@ -3167,49 +3188,49 @@
       "name": "Generator Paris",
       "cls": 0,
       "rating": 4.1,
-      "reviews": 9534,
-      "ok": false
-     },
-     {
-      "name": "Novotel Paris Est",
-      "cls": 4,
-      "rating": 3.6,
-      "reviews": 6724,
+      "reviews": 9545,
       "ok": false
      },
      {
       "name": "Résidhome Quai d'Ivry",
       "cls": 3,
       "rating": 4.4,
-      "reviews": 277,
+      "reviews": 278,
       "ok": true
      },
      {
-      "name": "Hôtel des Ecrivains",
-      "cls": 3,
-      "rating": 4.3,
-      "reviews": 680,
-      "ok": true
-     },
-     {
-      "name": "Hotel Beaugrenelle Tour Eiffel",
-      "cls": 3,
-      "rating": 3.8,
-      "reviews": 708,
-      "ok": false
-     },
-     {
-      "name": "La Parizienne Hotel",
-      "cls": 3,
+      "name": "Glint Paris",
+      "cls": 0,
       "rating": 4.5,
-      "reviews": 1104,
-      "ok": true
+      "reviews": 3404,
+      "ok": false
      },
      {
       "name": "Hôtel Graphik Montparnasse",
       "cls": 3,
       "rating": 4.5,
       "reviews": 336,
+      "ok": true
+     },
+     {
+      "name": "Exe Paris Centre",
+      "cls": 3,
+      "rating": 3.9,
+      "reviews": 879,
+      "ok": false
+     },
+     {
+      "name": "Best Western Premier Faubourg 88",
+      "cls": 4,
+      "rating": 4.3,
+      "reviews": 777,
+      "ok": true
+     },
+     {
+      "name": "Crowne Plaza Paris - Republique by IHG",
+      "cls": 4,
+      "rating": 4.1,
+      "reviews": 3038,
       "ok": true
      }
     ]
@@ -3220,14 +3241,14 @@
    "patternId": "w8-fri-7n",
    "nights": 7,
    "adults": 2,
-   "departureDate": "2027-01-29",
-   "returnDate": "2027-02-05",
+   "departureDate": "2027-02-05",
+   "returnDate": "2027-02-12",
    "flight": {
-    "amount": 2398600,
+    "amount": 2986600,
     "stage": "roundtrip_search",
     "outboundEcho": "absent",
     "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:39:00.000Z",
+    "observedAt": "2026-12-07T05:40:46.000Z",
     "legs": [
      [
       {
@@ -3235,38 +3256,38 @@
        "airline": "Air Premia",
        "from": "ICN",
        "to": "LAX",
-       "departure": "2027-01-29 13:20",
-       "arrival": "2027-01-29 07:20"
+       "departure": "2027-02-05 13:20",
+       "arrival": "2027-02-05 07:20"
       }
      ],
      [
       {
-       "number": "YP 102",
+       "number": "YP 104",
        "airline": "Air Premia",
        "from": "LAX",
        "to": "ICN",
-       "departure": "2027-02-05 09:50",
-       "arrival": "2027-02-06 16:20"
+       "departure": "2027-02-12 22:30",
+       "arrival": "2027-02-14 04:50"
       }
      ]
     ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAxLTI5Ih8KA0lDThIKMjAyNy0wMS0yORoDTEFYKgJZUDIDMTAxKABqBwgBEgNJQ05yBwgBEgNMQVgaIBIKMjAyNy0wMi0wNSgAagcIARIDTEFYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAyLTA1Ih8KA0lDThIKMjAyNy0wMi0wNRoDTEFYKgJZUDIDMTAxKABqBwgBEgNJQ05yBwgBEgNMQVgaIBIKMjAyNy0wMi0xMigAagcIARIDTEFYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    "hotel": {
     "stars": 3,
     "rating": 4.1,
-    "reviews": 1360,
+    "reviews": 1363,
     "name": "Hollywood Historic Hotel",
     "room": "Deluxe Room, 1 King Bed, Non Smoking",
     "supplier": "Agoda",
-    "amount": 997307,
+    "amount": 951766,
     "feeReserveKRW": 0,
     "taxStatus": "included",
     "quoteLevel": "room",
-    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjauu2f_a6YAxV4SH8AHSkXM8gYACICCAEQDRoCb2E&co=1&gclid=EAIaIQobChMI2rrtn_2umAMVeEh_AB0pFzPIEAoYBSADEgKTw_D_BwE&cid=CAASugHkaCU7H5gjecJ2M5KlykcCe-ztpGmpB1MCFmhcxMzkgVVFa2jpeFYAw0mIEaCOs8Y5gtMQIthsiqwNEXvVBDHKTWm52bcHGQsVJWNeldfewkZzzoRe44pKMWvcp3Kxu1W8XTzAJCx1lEVvV-rdHTgVQCFPdZq2ozkznlZH_S33YQhQnmUMnocE-Q4-ok-ox72ELcmZ7GcuikA4rJqDXoarH4NNKiKUhrCi0mDEOp-Pyt8ZcdA09O8xtmw&sig=AOD64_0Kj1x45Nfy6tlynWgqz6waLyP7Xg&adurl",
+    "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjQn_3YysCYAxVvlFAGHTmeAI0YACICCAEQAhoCZGc&co=1&gclid=EAIaIQobChMI0J_92MrAmAMVb5RQBh05ngCNEAoYAyACEgJWrPD_BwE&cid=CAASlwHkaGL7UIAHIE0xXWVX0klzNys8bba_xnKDQi0ipcoRcskPj0mkSYDIBo2zZIoQrNqKSaPFBzdVUuv1m-GVBeAUDxbQN_l2l-yCA5cspBMxsCNbFge8lHxk5gx5zz0vrAHlKHxkR0M94LtS6Fu3BIBSXekRulZ7UYhWqdrfD7H7apfqnlr8o45kpby6LgLvEjfbIZAmcWUi&sig=AOD64_03Jn6GrTiIkEgmer2epFWgQIRyyw&adurl",
     "pageLink": "https://www.google.com/travel/hotels/entity/ChYItaH8ke3IpJIHGgovbS8wNGdra3F2EAE?hl=en&gl=kr",
     "breakfast": "unknown",
-    "cancellation": "free",
+    "cancellation": "unknown",
     "zone": "할리우드 주변",
     "station": "도심 기준점에서 직선 1.8km",
     "walk": null,
@@ -3274,116 +3295,12 @@
      "전용 욕실은 판매처 확인 필요",
      "식사 조건 확인 필요 · 외부 아침 식사 예산 유지",
      "창문 유무 확인 필요",
-     "객실 면적 확인 필요"
+     "객실 면적 확인 필요",
+     "취소 조건 확인 필요"
     ],
-    "observedAt": "2026-11-30T05:39:05.249Z"
+    "observedAt": "2026-12-07T05:40:50.113Z"
    },
    "errors": [],
-   "hotelSearch": {
-    "found": 8,
-    "passed": 4,
-    "candidates": [
-     {
-      "name": "Samesun Hollywood",
-      "cls": 3,
-      "rating": 4.1,
-      "reviews": 1461,
-      "ok": true
-     },
-     {
-      "name": "Hollywood Historic Hotel",
-      "cls": 3,
-      "rating": 4.1,
-      "reviews": 1360,
-      "ok": true
-     },
-     {
-      "name": "The Hotel Hollywood",
-      "cls": 2,
-      "rating": 3.9,
-      "reviews": 582,
-      "ok": false
-     },
-     {
-      "name": "The Moment Hotel",
-      "cls": 3,
-      "rating": 3.9,
-      "reviews": 681,
-      "ok": false
-     },
-     {
-      "name": "Kasa Sunset Los Angeles",
-      "cls": 4,
-      "rating": 4.6,
-      "reviews": 539,
-      "ok": true
-     },
-     {
-      "name": "Hampton Inn & Suites Los Angeles/Hollywood",
-      "cls": 3,
-      "rating": 4.3,
-      "reviews": 1088,
-      "ok": true
-     },
-     {
-      "name": "HOLLYWOOD VOLUME, a Tribute Portfolio Hotel",
-      "cls": 4,
-      "rating": 3.6,
-      "reviews": 280,
-      "ok": false
-     },
-     {
-      "name": "Hilton Garden Inn Los Angeles/Hollywood",
-      "cls": 3,
-      "rating": 3.8,
-      "reviews": 1699,
-      "ok": false
-     }
-    ]
-   }
-  },
-  {
-   "city": "losangeles",
-   "patternId": "w16-fri-7n",
-   "nights": 7,
-   "adults": 2,
-   "departureDate": "2027-03-26",
-   "returnDate": "2027-04-02",
-   "flight": {
-    "amount": 2348600,
-    "stage": "roundtrip_search",
-    "outboundEcho": "absent",
-    "supplier": "Google Flights",
-    "observedAt": "2026-11-30T05:39:07.000Z",
-    "legs": [
-     [
-      {
-       "number": "YP 101",
-       "airline": "Air Premia",
-       "from": "ICN",
-       "to": "LAX",
-       "departure": "2027-03-26 13:20",
-       "arrival": "2027-03-26 08:20"
-      }
-     ],
-     [
-      {
-       "number": "YP 102",
-       "airline": "Air Premia",
-       "from": "LAX",
-       "to": "ICN",
-       "departure": "2027-04-02 10:50",
-       "arrival": "2027-04-03 15:50"
-      }
-     ]
-    ],
-    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTAzLTI2Ih8KA0lDThIKMjAyNy0wMy0yNhoDTEFYKgJZUDIDMTAxKABqBwgBEgNJQ05yBwgBEgNMQVgaIBIKMjAyNy0wNC0wMigAagcIARIDTEFYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   "hotel": null,
-   "errors": [
-    "숙박: Samesun Hollywood: 인정하는 예약처의 객실 요금이 없어요.",
-    "숙박: Hampton Inn & Suites Los Angeles/Hollywood: 인정하는 예약처의 객실 요금이 없어요."
-   ],
    "hotelSearch": {
     "found": 8,
     "passed": 2,
@@ -3392,7 +3309,21 @@
       "name": "Samesun Hollywood",
       "cls": 3,
       "rating": 4.1,
-      "reviews": 1461,
+      "reviews": 1463,
+      "ok": true
+     },
+     {
+      "name": "The Emerald Inn On Sunset",
+      "cls": 2,
+      "rating": 3.8,
+      "reviews": 10,
+      "ok": false
+     },
+     {
+      "name": "Hollywood Historic Hotel",
+      "cls": 3,
+      "rating": 4.1,
+      "reviews": 1363,
       "ok": true
      },
      {
@@ -3410,10 +3341,114 @@
       "ok": false
      },
      {
+      "name": "The Dixie Hollywood Hotel",
+      "cls": 3,
+      "rating": 3.7,
+      "reviews": 1484,
+      "ok": false
+     },
+     {
+      "name": "Fenix Hotel Hollywood",
+      "cls": 4,
+      "rating": 4,
+      "reviews": 97,
+      "ok": false
+     },
+     {
+      "name": "Quality Inn Near Hollywood Walk of Fame",
+      "cls": 4,
+      "rating": 3.6,
+      "reviews": 770,
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "city": "losangeles",
+   "patternId": "w16-fri-7n",
+   "nights": 7,
+   "adults": 2,
+   "departureDate": "2027-04-02",
+   "returnDate": "2027-04-09",
+   "flight": {
+    "amount": 2306600,
+    "stage": "roundtrip_search",
+    "outboundEcho": "absent",
+    "supplier": "Google Flights",
+    "observedAt": "2026-12-07T05:40:52.000Z",
+    "legs": [
+     [
+      {
+       "number": "YP 101",
+       "airline": "Air Premia",
+       "from": "ICN",
+       "to": "LAX",
+       "departure": "2027-04-02 13:00",
+       "arrival": "2027-04-02 08:20"
+      }
+     ],
+     [
+      {
+       "number": "YP 102",
+       "airline": "Air Premia",
+       "from": "LAX",
+       "to": "ICN",
+       "departure": "2027-04-09 10:50",
+       "arrival": "2027-04-10 15:50"
+      }
+     ]
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=kr&curr=KRW&tfs=CBwQAhpBEgoyMDI3LTA0LTAyIh8KA0lDThIKMjAyNy0wNC0wMhoDTEFYKgJZUDIDMTAxKABqBwgBEgNJQ05yBwgBEgNMQVgaIBIKMjAyNy0wNC0wOSgAagcIARIDTEFYcgcIARIDSUNOQAFAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   "hotel": null,
+   "errors": [
+    "숙박: Samesun Hollywood: 인정하는 예약처의 객실 요금이 없어요."
+   ],
+   "hotelSearch": {
+    "found": 8,
+    "passed": 1,
+    "candidates": [
+     {
+      "name": "Samesun Hollywood",
+      "cls": 3,
+      "rating": 4.1,
+      "reviews": 1463,
+      "ok": true
+     },
+     {
+      "name": "The Emerald Inn On Sunset",
+      "cls": 2,
+      "rating": 3.8,
+      "reviews": 10,
+      "ok": false
+     },
+     {
+      "name": "Americas Best Value Inn Hollywood Los Angeles",
+      "cls": 2,
+      "rating": 3.5,
+      "reviews": 473,
+      "ok": false
+     },
+     {
       "name": "Rodeway Inn near Melrose Ave",
       "cls": 4,
       "rating": 3.8,
-      "reviews": 535,
+      "reviews": 536,
+      "ok": false
+     },
+     {
+      "name": "The Dixie Hollywood Hotel",
+      "cls": 3,
+      "rating": 3.7,
+      "reviews": 1484,
+      "ok": false
+     },
+     {
+      "name": "La Mirage Inn Hollywood",
+      "cls": 0,
+      "rating": 4.2,
+      "reviews": 252,
       "ok": false
      },
      {
@@ -3424,25 +3459,11 @@
       "ok": false
      },
      {
-      "name": "The Dixie Hollywood Hotel",
-      "cls": 3,
-      "rating": 3.7,
-      "reviews": 1483,
-      "ok": false
-     },
-     {
       "name": "Quality Inn Near Hollywood Walk of Fame",
       "cls": 4,
       "rating": 3.6,
-      "reviews": 767,
+      "reviews": 770,
       "ok": false
-     },
-     {
-      "name": "Hampton Inn & Suites Los Angeles/Hollywood",
-      "cls": 3,
-      "rating": 4.3,
-      "reviews": 1088,
-      "ok": true
      }
     ]
    }
